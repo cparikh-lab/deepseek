@@ -1,0 +1,89 @@
+{
+  "weight_bytes": 510286023000,
+  "weight_gb": 510.286023,
+  "engram_table_bytes": 196613849600,
+  "engram_table_gb": 196.6138496,
+  "weights_minus_engram_gb": 313.6721734,
+  "global_kv_bytes_per_token": 890.0,
+  "global_kv_gb_at_1m": 0.93323264,
+  "window_kv_bytes_all_layers": 2906112,
+  "window_kv_mb": 2.906112,
+  "nodes": [
+    {
+      "name": "H200_SXM",
+      "capacity_gb": 141,
+      "source": "https://www.nvidia.com/en-us/data-center/h200/",
+      "weights_fit": false,
+      "headroom_after_weights_gb": -369.286023,
+      "headroom_after_weights_and_engram_offload_gb": -172.6721734
+    },
+    {
+      "name": "B200_SXM",
+      "capacity_gb": 180,
+      "source": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components",
+      "weights_fit": false,
+      "headroom_after_weights_gb": -330.286023,
+      "headroom_after_weights_and_engram_offload_gb": -133.6721734
+    },
+    {
+      "name": "HGX_H200_8",
+      "capacity_gb": 1128,
+      "source": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components",
+      "weights_fit": true,
+      "headroom_after_weights_gb": 617.713977,
+      "headroom_after_weights_and_engram_offload_gb": 814.3278266
+    },
+    {
+      "name": "HGX_B200_8",
+      "capacity_gb": 1440,
+      "source": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory-h100-h200-b200/components",
+      "weights_fit": true,
+      "headroom_after_weights_gb": 929.713977,
+      "headroom_after_weights_and_engram_offload_gb": 1126.3278266
+    }
+  ],
+  "one_m_sequences_in_leftover_hbm_ignoring_workspace": {
+    "8xH200": 661.9078143259113,
+    "8xB200": 996.2295971559674,
+    "note": "Upper bound from leftover HBM after checkpoint bytes. Activations, fragmentation, and engine workspace are excluded, so real concurrency is lower."
+  },
+  "cost_estimates": {
+    "disclaimer": "ESTIMATE ONLY. Hourly node prices and throughputs below are labeled assumptions, not measured invoices or published list prices.",
+    "estimates": [
+      {
+        "rate_label": "assumed_8xH200_usd_per_hour",
+        "usd_per_hour_assumed": 20.0,
+        "throughput_label": "assumed_decode_tok_s_aggregate",
+        "tok_s_assumed": 1000,
+        "usd_per_1m_output_tokens_estimate": 5.555555555555555,
+        "formula": "usd_per_hour / (tok_s * 3600 / 1e6)"
+      },
+      {
+        "rate_label": "assumed_8xH200_usd_per_hour",
+        "usd_per_hour_assumed": 20.0,
+        "throughput_label": "assumed_decode_tok_s_aggregate",
+        "tok_s_assumed": 4000,
+        "usd_per_1m_output_tokens_estimate": 1.3888888888888888,
+        "formula": "usd_per_hour / (tok_s * 3600 / 1e6)"
+      },
+      {
+        "rate_label": "assumed_8xB200_usd_per_hour",
+        "usd_per_hour_assumed": 30.0,
+        "throughput_label": "assumed_decode_tok_s_aggregate",
+        "tok_s_assumed": 1000,
+        "usd_per_1m_output_tokens_estimate": 8.333333333333334,
+        "formula": "usd_per_hour / (tok_s * 3600 / 1e6)"
+      },
+      {
+        "rate_label": "assumed_8xB200_usd_per_hour",
+        "usd_per_hour_assumed": 30.0,
+        "throughput_label": "assumed_decode_tok_s_aggregate",
+        "tok_s_assumed": 4000,
+        "usd_per_1m_output_tokens_estimate": 2.0833333333333335,
+        "formula": "usd_per_hour / (tok_s * 3600 / 1e6)"
+      }
+    ]
+  },
+  "vllm_recipe_vram_minimum_gb": 614,
+  "vllm_recipe_source": "https://recipes.vllm.ai/deepseek-ai/DeepSeek-V4.1-Flash"
+}

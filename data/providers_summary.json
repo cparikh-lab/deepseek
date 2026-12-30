@@ -1,0 +1,170 @@
+{
+  "fetched_at_utc": "2026-12-30T12:28:27Z",
+  "sources": {
+    "models": "https://openrouter.ai/api/v1/models",
+    "endpoints": "https://openrouter.ai/api/v1/models/{id}/endpoints",
+    "pages": {
+      "deepseek/deepseek-v4.1-flash-1214": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "deepseek/deepseek-v4.1-flash-1017": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+      "deepseek/deepseek-v4.1-flash": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+    }
+  },
+  "models": {
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "n_endpoints": 72,
+      "n_providers": 48,
+      "catalog_pricing": {
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000003",
+        "overrides": [
+          {
+            "utc_days": [
+              "saturday",
+              "sunday"
+            ],
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 0,
+            "utc_end": 100,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 100,
+            "utc_end": 400,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 400,
+            "utc_end": 600,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 600,
+            "utc_end": 1000,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 1000,
+            "utc_end": 0,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          }
+        ]
+      },
+      "catalog_context_length": 1048576,
+      "api_latency_non_null": 0,
+      "api_throughput_non_null": 0,
+      "page_stats_extracted": 73
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "n_endpoints": 54,
+      "n_providers": 35,
+      "catalog_pricing": {
+        "prompt": "0.00000004",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000111"
+      },
+      "catalog_context_length": 1048576,
+      "api_latency_non_null": 0,
+      "api_throughput_non_null": 0,
+      "page_stats_extracted": 55
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "n_endpoints": 30,
+      "n_providers": 19,
+      "catalog_pricing": {
+        "prompt": "0.00000005",
+        "completion": "0.00000024",
+        "input_cache_read": "0.000000018"
+      },
+      "catalog_context_length": 1048576,
+      "api_latency_non_null": 0,
+      "api_throughput_non_null": 0,
+      "page_stats_extracted": 30
+    }
+  },
+  "flash_1214": {
+    "n_endpoints": 72,
+    "n_providers": 48,
+    "quantization_counts": {
+      "mxfp4": 3,
+      "fp4": 6,
+      "unknown": 30,
+      "fp8": 33
+    },
+    "prompt_usd_per_m": {
+      "min": 0.03,
+      "max": 0.8999999999999999,
+      "ratio_max_over_min": 29.999999999999996,
+      "n": 72
+    },
+    "completion_usd_per_m": {
+      "min": 0.09999999999999999,
+      "max": 3.6500000000000004,
+      "ratio_max_over_min": 36.50000000000001,
+      "n": 72
+    },
+    "cache_read_usd_per_m": {
+      "min": 0.0,
+      "max": 0.08499999999999999,
+      "ratio_max_over_min": null,
+      "n": 72
+    },
+    "context_lengths": [
+      1000000,
+      1024000,
+      1040000,
+      1048576
+    ],
+    "n_with_page_latency": 71,
+    "n_with_page_throughput": 71
+  }
+}

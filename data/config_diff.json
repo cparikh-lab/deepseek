@@ -1,0 +1,2648 @@
+{
+  "sha256": {
+    "1214": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
+    "v3": "cbf0b95dc614de208a109bb5fd4e7eed11385e9c68411d2c17db5319443035d9",
+    "v32": "c7fa8b191e9936d8e6a57d864baab82b792fae16a116416cdd3a75ba76bc5af1",
+    "v4_flash": "b628e63398a645abc711d92207f8737dd8140f7a4ef1e0a5b3616019e0ddd818",
+    "v4_pro": "5fe4568daee51c208cb8a79538eaeda090ae011ade1dee2c386aa95f569c810e",
+    "v41": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
+    "v41_1017": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879"
+  },
+  "diffs": {
+    "v3": {
+      "identical_bytes": false,
+      "n_field_diffs": 129
+    },
+    "v32": {
+      "identical_bytes": false,
+      "n_field_diffs": 128
+    },
+    "v4_flash": {
+      "identical_bytes": false,
+      "n_field_diffs": 129
+    },
+    "v4_pro": {
+      "identical_bytes": false,
+      "n_field_diffs": 129
+    },
+    "v41": {
+      "identical_bytes": true,
+      "n_field_diffs": 0
+    },
+    "v41_1017": {
+      "identical_bytes": true,
+      "n_field_diffs": 0
+    }
+  },
+  "detail": {
+    "v3": {
+      "identical_bytes": false,
+      "n_field_diffs": 129,
+      "diffs": [
+        {
+          "field": "architectures",
+          "v1214": "[\"DeepseekV41ForCausalLM\"]",
+          "other": "[\"DeepseekV3ForCausalLM\"]"
+        },
+        {
+          "field": "attention_bias",
+          "v1214": null,
+          "other": "false"
+        },
+        {
+          "field": "attention_dropout",
+          "v1214": null,
+          "other": "0.0"
+        },
+        {
+          "field": "auto_map.AutoConfig",
+          "v1214": null,
+          "other": "configuration_deepseek.DeepseekV3Config"
+        },
+        {
+          "field": "auto_map.AutoModel",
+          "v1214": null,
+          "other": "modeling_deepseek.DeepseekV3Model"
+        },
+        {
+          "field": "auto_map.AutoModelForCausalLM",
+          "v1214": null,
+          "other": "modeling_deepseek.DeepseekV3ForCausalLM"
+        },
+        {
+          "field": "dtype",
+          "v1214": "bfloat16",
+          "other": null
+        },
+        {
+          "field": "ep_size",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "first_k_dense_replace",
+          "v1214": null,
+          "other": "3"
+        },
+        {
+          "field": "hidden_act",
+          "v1214": null,
+          "other": "silu"
+        },
+        {
+          "field": "hidden_size",
+          "v1214": null,
+          "other": "7168"
+        },
+        {
+          "field": "image_token_id",
+          "v1214": "129264",
+          "other": null
+        },
+        {
+          "field": "initializer_range",
+          "v1214": null,
+          "other": "0.02"
+        },
+        {
+          "field": "intermediate_size",
+          "v1214": null,
+          "other": "18432"
+        },
+        {
+          "field": "kv_lora_rank",
+          "v1214": null,
+          "other": "512"
+        },
+        {
+          "field": "max_position_embeddings",
+          "v1214": null,
+          "other": "163840"
+        },
+        {
+          "field": "model_type",
+          "v1214": "deepseek_v41",
+          "other": "deepseek_v3"
+        },
+        {
+          "field": "moe_intermediate_size",
+          "v1214": null,
+          "other": "2048"
+        },
+        {
+          "field": "moe_layer_freq",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "n_group",
+          "v1214": null,
+          "other": "8"
+        },
+        {
+          "field": "n_routed_experts",
+          "v1214": null,
+          "other": "256"
+        },
+        {
+          "field": "n_shared_experts",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "norm_topk_prob",
+          "v1214": null,
+          "other": "true"
+        },
+        {
+          "field": "num_attention_heads",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "num_experts_per_tok",
+          "v1214": null,
+          "other": "8"
+        },
+        {
+          "field": "num_hidden_layers",
+          "v1214": null,
+          "other": "61"
+        },
+        {
+          "field": "num_key_value_heads",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "num_nextn_predict_layers",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "pad_token_id",
+          "v1214": "2",
+          "other": null
+        },
+        {
+          "field": "q_lora_rank",
+          "v1214": null,
+          "other": "1536"
+        },
+        {
+          "field": "qk_nope_head_dim",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "qk_rope_head_dim",
+          "v1214": null,
+          "other": "64"
+        },
+        {
+          "field": "quantization_config.expert_dtype",
+          "v1214": "fp4",
+          "other": null
+        },
+        {
+          "field": "quantization_config.fmt",
+          "v1214": null,
+          "other": "e4m3"
+        },
+        {
+          "field": "quantization_config.scale_fmt",
+          "v1214": "ue8m0",
+          "other": null
+        },
+        {
+          "field": "quantization_config.weight_block_size",
+          "v1214": "[32,32]",
+          "other": "[128,128]"
+        },
+        {
+          "field": "rms_norm_eps",
+          "v1214": null,
+          "other": "1e-06"
+        },
+        {
+          "field": "rope_scaling.beta_fast",
+          "v1214": null,
+          "other": "32"
+        },
+        {
+          "field": "rope_scaling.beta_slow",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "rope_scaling.factor",
+          "v1214": null,
+          "other": "40"
+        },
+        {
+          "field": "rope_scaling.mscale",
+          "v1214": null,
+          "other": "1.0"
+        },
+        {
+          "field": "rope_scaling.mscale_all_dim",
+          "v1214": null,
+          "other": "1.0"
+        },
+        {
+          "field": "rope_scaling.original_max_position_embeddings",
+          "v1214": null,
+          "other": "4096"
+        },
+        {
+          "field": "rope_scaling.type",
+          "v1214": null,
+          "other": "yarn"
+        },
+        {
+          "field": "rope_theta",
+          "v1214": null,
+          "other": "10000"
+        },
+        {
+          "field": "routed_scaling_factor",
+          "v1214": null,
+          "other": "2.5"
+        },
+        {
+          "field": "scoring_func",
+          "v1214": null,
+          "other": "sigmoid"
+        },
+        {
+          "field": "text_config.attention_bias",
+          "v1214": "false",
+          "other": null
+        },
+        {
+          "field": "text_config.attention_dropout",
+          "v1214": "0.0",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_block_size",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_source_layer_id",
+          "v1214": "20",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_topk_blocks",
+          "v1214": "2048",
+          "other": null
+        },
+        {
+          "field": "text_config.compress_ratios",
+          "v1214": "[0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0]",
+          "other": null
+        },
+        {
+          "field": "text_config.compress_rope_theta",
+          "v1214": "160000",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_block_size",
+          "v1214": "5",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_markov_rank",
+          "v1214": "256",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_n_routed_experts",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_noise_token_id",
+          "v1214": "128799",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_num_experts_per_tok",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_target_layer_ids",
+          "v1214": "[37,38,39]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_compressed_vocab_size",
+          "v1214": "99092",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_head_dim",
+          "v1214": "256",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_layer_ids",
+          "v1214": "[1,14]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_max_ngram_size",
+          "v1214": "4",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_n_heads",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_num_embeddings",
+          "v1214": "[384006168,384016682]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_pad_token_id",
+          "v1214": "2",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_vocab_size",
+          "v1214": "16000000",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_eps",
+          "v1214": "1e-06",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_mult",
+          "v1214": "4",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_sinkhorn_iters",
+          "v1214": "20",
+          "other": null
+        },
+        {
+          "field": "text_config.head_dim",
+          "v1214": "512",
+          "other": null
+        },
+        {
+          "field": "text_config.hidden_act",
+          "v1214": "silu",
+          "other": null
+        },
+        {
+          "field": "text_config.hidden_size",
+          "v1214": "5120",
+          "other": null
+        },
+        {
+          "field": "text_config.index_head_dim",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.index_n_heads",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "text_config.index_source_layer_ids",
+          "v1214": "[2,8,14,20,24,28,32,36]",
+          "other": null
+        },
+        {
+          "field": "text_config.index_topk",
+          "v1214": "512",
+          "other": null
+        },
+        {
+          "field": "text_config.initializer_range",
+          "v1214": "0.02",
+          "other": null
+        },
+        {
+          "field": "text_config.kv_source_layer_ids",
+          "v1214": "[2,8,14,20]",
+          "other": null
+        },
+        {
+          "field": "text_config.max_position_embeddings",
+          "v1214": "1048576",
+          "other": null
+        },
+        {
+          "field": "text_config.model_type",
+          "v1214": "deepseek_v41_text",
+          "other": null
+        },
+        {
+          "field": "text_config.moe_intermediate_size",
+          "v1214": "2304",
+          "other": null
+        },
+        {
+          "field": "text_config.n_routed_experts",
+          "v1214": "384",
+          "other": null
+        },
+        {
+          "field": "text_config.n_shared_experts",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.norm_topk_prob",
+          "v1214": "true",
+          "other": null
+        },
+        {
+          "field": "text_config.num_attention_heads",
+          "v1214": "64",
+          "other": null
+        },
+        {
+          "field": "text_config.num_experts_per_tok",
+          "v1214": "6",
+          "other": null
+        },
+        {
+          "field": "text_config.num_hidden_layers",
+          "v1214": "40",
+          "other": null
+        },
+        {
+          "field": "text_config.num_key_value_heads",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.num_nextn_predict_layers",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "text_config.o_groups",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.o_lora_rank",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "text_config.q_lora_rank",
+          "v1214": "1280",
+          "other": null
+        },
+        {
+          "field": "text_config.qk_rope_head_dim",
+          "v1214": "64",
+          "other": null
+        },
+        {
+          "field": "text_config.rms_norm_eps",
+          "v1214": "1e-20",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.beta_fast",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.beta_slow",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.factor",
+          "v1214": "16",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.original_max_position_embeddings",
+          "v1214": "65536",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.rope_type",
+          "v1214": "yarn",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_theta",
+          "v1214": "10000",
+          "other": null
+        },
+        {
+          "field": "text_config.routed_scaling_factor",
+          "v1214": "1.5",
+          "other": null
+        },
+        {
+          "field": "text_config.scoring_func",
+          "v1214": "sqrtsoftplus",
+          "other": null
+        },
+        {
+          "field": "text_config.sliding_window",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.swiglu_limit",
+          "v1214": "10.0",
+          "other": null
+        },
+        {
+          "field": "text_config.tie_word_embeddings",
+          "v1214": "false",
+          "other": null
+        },
+        {
+          "field": "text_config.topk_method",
+          "v1214": "noaux_tc",
+          "other": null
+        },
+        {
+          "field": "text_config.use_cache",
+          "v1214": "true",
+          "other": null
+        },
+        {
+          "field": "text_config.vocab_size",
+          "v1214": "129280",
+          "other": null
+        },
+        {
+          "field": "tie_word_embeddings",
+          "v1214": null,
+          "other": "false"
+        },
+        {
+          "field": "topk_group",
+          "v1214": null,
+          "other": "4"
+        },
+        {
+          "field": "topk_method",
+          "v1214": null,
+          "other": "noaux_tc"
+        },
+        {
+          "field": "torch_dtype",
+          "v1214": null,
+          "other": "bfloat16"
+        },
+        {
+          "field": "transformers_version",
+          "v1214": "5.6.0",
+          "other": "4.33.1"
+        },
+        {
+          "field": "use_cache",
+          "v1214": null,
+          "other": "true"
+        },
+        {
+          "field": "v_head_dim",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "vision_config.downsample_ratio",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "vision_config.hidden_size",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "vision_config.intermediate_size",
+          "v1214": "2816",
+          "other": null
+        },
+        {
+          "field": "vision_config.max_image_tokens",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "vision_config.max_wh_ratio",
+          "v1214": "null",
+          "other": null
+        },
+        {
+          "field": "vision_config.min_pixels",
+          "v1214": "295936",
+          "other": null
+        },
+        {
+          "field": "vision_config.model_type",
+          "v1214": "deepseek_v41_vision",
+          "other": null
+        },
+        {
+          "field": "vision_config.num_attention_heads",
+          "v1214": "16",
+          "other": null
+        },
+        {
+          "field": "vision_config.num_hidden_layers",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "vision_config.patch_size",
+          "v1214": "14",
+          "other": null
+        },
+        {
+          "field": "vision_config.rope_theta",
+          "v1214": "10000",
+          "other": null
+        },
+        {
+          "field": "vocab_size",
+          "v1214": null,
+          "other": "129280"
+        }
+      ]
+    },
+    "v32": {
+      "identical_bytes": false,
+      "n_field_diffs": 128,
+      "diffs": [
+        {
+          "field": "architectures",
+          "v1214": "[\"DeepseekV41ForCausalLM\"]",
+          "other": "[\"DeepseekV32ForCausalLM\"]"
+        },
+        {
+          "field": "attention_bias",
+          "v1214": null,
+          "other": "false"
+        },
+        {
+          "field": "attention_dropout",
+          "v1214": null,
+          "other": "0.0"
+        },
+        {
+          "field": "dtype",
+          "v1214": "bfloat16",
+          "other": null
+        },
+        {
+          "field": "ep_size",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "first_k_dense_replace",
+          "v1214": null,
+          "other": "3"
+        },
+        {
+          "field": "hidden_act",
+          "v1214": null,
+          "other": "silu"
+        },
+        {
+          "field": "hidden_size",
+          "v1214": null,
+          "other": "7168"
+        },
+        {
+          "field": "image_token_id",
+          "v1214": "129264",
+          "other": null
+        },
+        {
+          "field": "index_head_dim",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "index_n_heads",
+          "v1214": null,
+          "other": "64"
+        },
+        {
+          "field": "index_topk",
+          "v1214": null,
+          "other": "2048"
+        },
+        {
+          "field": "initializer_range",
+          "v1214": null,
+          "other": "0.02"
+        },
+        {
+          "field": "intermediate_size",
+          "v1214": null,
+          "other": "18432"
+        },
+        {
+          "field": "kv_lora_rank",
+          "v1214": null,
+          "other": "512"
+        },
+        {
+          "field": "max_position_embeddings",
+          "v1214": null,
+          "other": "163840"
+        },
+        {
+          "field": "model_type",
+          "v1214": "deepseek_v41",
+          "other": "deepseek_v32"
+        },
+        {
+          "field": "moe_intermediate_size",
+          "v1214": null,
+          "other": "2048"
+        },
+        {
+          "field": "moe_layer_freq",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "n_group",
+          "v1214": null,
+          "other": "8"
+        },
+        {
+          "field": "n_routed_experts",
+          "v1214": null,
+          "other": "256"
+        },
+        {
+          "field": "n_shared_experts",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "norm_topk_prob",
+          "v1214": null,
+          "other": "true"
+        },
+        {
+          "field": "num_attention_heads",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "num_experts_per_tok",
+          "v1214": null,
+          "other": "8"
+        },
+        {
+          "field": "num_hidden_layers",
+          "v1214": null,
+          "other": "61"
+        },
+        {
+          "field": "num_key_value_heads",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "num_nextn_predict_layers",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "pad_token_id",
+          "v1214": "2",
+          "other": null
+        },
+        {
+          "field": "q_lora_rank",
+          "v1214": null,
+          "other": "1536"
+        },
+        {
+          "field": "qk_nope_head_dim",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "qk_rope_head_dim",
+          "v1214": null,
+          "other": "64"
+        },
+        {
+          "field": "quantization_config.expert_dtype",
+          "v1214": "fp4",
+          "other": null
+        },
+        {
+          "field": "quantization_config.fmt",
+          "v1214": null,
+          "other": "e4m3"
+        },
+        {
+          "field": "quantization_config.weight_block_size",
+          "v1214": "[32,32]",
+          "other": "[128,128]"
+        },
+        {
+          "field": "rms_norm_eps",
+          "v1214": null,
+          "other": "1e-06"
+        },
+        {
+          "field": "rope_scaling.beta_fast",
+          "v1214": null,
+          "other": "32"
+        },
+        {
+          "field": "rope_scaling.beta_slow",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "rope_scaling.factor",
+          "v1214": null,
+          "other": "40"
+        },
+        {
+          "field": "rope_scaling.mscale",
+          "v1214": null,
+          "other": "1.0"
+        },
+        {
+          "field": "rope_scaling.mscale_all_dim",
+          "v1214": null,
+          "other": "1.0"
+        },
+        {
+          "field": "rope_scaling.original_max_position_embeddings",
+          "v1214": null,
+          "other": "4096"
+        },
+        {
+          "field": "rope_scaling.type",
+          "v1214": null,
+          "other": "yarn"
+        },
+        {
+          "field": "rope_theta",
+          "v1214": null,
+          "other": "10000"
+        },
+        {
+          "field": "routed_scaling_factor",
+          "v1214": null,
+          "other": "2.5"
+        },
+        {
+          "field": "scoring_func",
+          "v1214": null,
+          "other": "sigmoid"
+        },
+        {
+          "field": "text_config.attention_bias",
+          "v1214": "false",
+          "other": null
+        },
+        {
+          "field": "text_config.attention_dropout",
+          "v1214": "0.0",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_block_size",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_source_layer_id",
+          "v1214": "20",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_topk_blocks",
+          "v1214": "2048",
+          "other": null
+        },
+        {
+          "field": "text_config.compress_ratios",
+          "v1214": "[0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0]",
+          "other": null
+        },
+        {
+          "field": "text_config.compress_rope_theta",
+          "v1214": "160000",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_block_size",
+          "v1214": "5",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_markov_rank",
+          "v1214": "256",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_n_routed_experts",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_noise_token_id",
+          "v1214": "128799",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_num_experts_per_tok",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_target_layer_ids",
+          "v1214": "[37,38,39]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_compressed_vocab_size",
+          "v1214": "99092",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_head_dim",
+          "v1214": "256",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_layer_ids",
+          "v1214": "[1,14]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_max_ngram_size",
+          "v1214": "4",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_n_heads",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_num_embeddings",
+          "v1214": "[384006168,384016682]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_pad_token_id",
+          "v1214": "2",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_vocab_size",
+          "v1214": "16000000",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_eps",
+          "v1214": "1e-06",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_mult",
+          "v1214": "4",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_sinkhorn_iters",
+          "v1214": "20",
+          "other": null
+        },
+        {
+          "field": "text_config.head_dim",
+          "v1214": "512",
+          "other": null
+        },
+        {
+          "field": "text_config.hidden_act",
+          "v1214": "silu",
+          "other": null
+        },
+        {
+          "field": "text_config.hidden_size",
+          "v1214": "5120",
+          "other": null
+        },
+        {
+          "field": "text_config.index_head_dim",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.index_n_heads",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "text_config.index_source_layer_ids",
+          "v1214": "[2,8,14,20,24,28,32,36]",
+          "other": null
+        },
+        {
+          "field": "text_config.index_topk",
+          "v1214": "512",
+          "other": null
+        },
+        {
+          "field": "text_config.initializer_range",
+          "v1214": "0.02",
+          "other": null
+        },
+        {
+          "field": "text_config.kv_source_layer_ids",
+          "v1214": "[2,8,14,20]",
+          "other": null
+        },
+        {
+          "field": "text_config.max_position_embeddings",
+          "v1214": "1048576",
+          "other": null
+        },
+        {
+          "field": "text_config.model_type",
+          "v1214": "deepseek_v41_text",
+          "other": null
+        },
+        {
+          "field": "text_config.moe_intermediate_size",
+          "v1214": "2304",
+          "other": null
+        },
+        {
+          "field": "text_config.n_routed_experts",
+          "v1214": "384",
+          "other": null
+        },
+        {
+          "field": "text_config.n_shared_experts",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.norm_topk_prob",
+          "v1214": "true",
+          "other": null
+        },
+        {
+          "field": "text_config.num_attention_heads",
+          "v1214": "64",
+          "other": null
+        },
+        {
+          "field": "text_config.num_experts_per_tok",
+          "v1214": "6",
+          "other": null
+        },
+        {
+          "field": "text_config.num_hidden_layers",
+          "v1214": "40",
+          "other": null
+        },
+        {
+          "field": "text_config.num_key_value_heads",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.num_nextn_predict_layers",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "text_config.o_groups",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.o_lora_rank",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "text_config.q_lora_rank",
+          "v1214": "1280",
+          "other": null
+        },
+        {
+          "field": "text_config.qk_rope_head_dim",
+          "v1214": "64",
+          "other": null
+        },
+        {
+          "field": "text_config.rms_norm_eps",
+          "v1214": "1e-20",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.beta_fast",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.beta_slow",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.factor",
+          "v1214": "16",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.original_max_position_embeddings",
+          "v1214": "65536",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.rope_type",
+          "v1214": "yarn",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_theta",
+          "v1214": "10000",
+          "other": null
+        },
+        {
+          "field": "text_config.routed_scaling_factor",
+          "v1214": "1.5",
+          "other": null
+        },
+        {
+          "field": "text_config.scoring_func",
+          "v1214": "sqrtsoftplus",
+          "other": null
+        },
+        {
+          "field": "text_config.sliding_window",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.swiglu_limit",
+          "v1214": "10.0",
+          "other": null
+        },
+        {
+          "field": "text_config.tie_word_embeddings",
+          "v1214": "false",
+          "other": null
+        },
+        {
+          "field": "text_config.topk_method",
+          "v1214": "noaux_tc",
+          "other": null
+        },
+        {
+          "field": "text_config.use_cache",
+          "v1214": "true",
+          "other": null
+        },
+        {
+          "field": "text_config.vocab_size",
+          "v1214": "129280",
+          "other": null
+        },
+        {
+          "field": "tie_word_embeddings",
+          "v1214": null,
+          "other": "false"
+        },
+        {
+          "field": "topk_group",
+          "v1214": null,
+          "other": "4"
+        },
+        {
+          "field": "topk_method",
+          "v1214": null,
+          "other": "noaux_tc"
+        },
+        {
+          "field": "torch_dtype",
+          "v1214": null,
+          "other": "bfloat16"
+        },
+        {
+          "field": "transformers_version",
+          "v1214": "5.6.0",
+          "other": "4.44.2"
+        },
+        {
+          "field": "use_cache",
+          "v1214": null,
+          "other": "true"
+        },
+        {
+          "field": "v_head_dim",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "vision_config.downsample_ratio",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "vision_config.hidden_size",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "vision_config.intermediate_size",
+          "v1214": "2816",
+          "other": null
+        },
+        {
+          "field": "vision_config.max_image_tokens",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "vision_config.max_wh_ratio",
+          "v1214": "null",
+          "other": null
+        },
+        {
+          "field": "vision_config.min_pixels",
+          "v1214": "295936",
+          "other": null
+        },
+        {
+          "field": "vision_config.model_type",
+          "v1214": "deepseek_v41_vision",
+          "other": null
+        },
+        {
+          "field": "vision_config.num_attention_heads",
+          "v1214": "16",
+          "other": null
+        },
+        {
+          "field": "vision_config.num_hidden_layers",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "vision_config.patch_size",
+          "v1214": "14",
+          "other": null
+        },
+        {
+          "field": "vision_config.rope_theta",
+          "v1214": "10000",
+          "other": null
+        },
+        {
+          "field": "vocab_size",
+          "v1214": null,
+          "other": "129280"
+        }
+      ]
+    },
+    "v4_flash": {
+      "identical_bytes": false,
+      "n_field_diffs": 129,
+      "diffs": [
+        {
+          "field": "architectures",
+          "v1214": "[\"DeepseekV41ForCausalLM\"]",
+          "other": "[\"DeepseekV4ForCausalLM\"]"
+        },
+        {
+          "field": "attention_bias",
+          "v1214": null,
+          "other": "false"
+        },
+        {
+          "field": "attention_dropout",
+          "v1214": null,
+          "other": "0.0"
+        },
+        {
+          "field": "compress_ratios",
+          "v1214": null,
+          "other": "[0,0,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,0]"
+        },
+        {
+          "field": "compress_rope_theta",
+          "v1214": null,
+          "other": "160000"
+        },
+        {
+          "field": "dtype",
+          "v1214": "bfloat16",
+          "other": null
+        },
+        {
+          "field": "expert_dtype",
+          "v1214": null,
+          "other": "fp4"
+        },
+        {
+          "field": "hc_eps",
+          "v1214": null,
+          "other": "1e-06"
+        },
+        {
+          "field": "hc_mult",
+          "v1214": null,
+          "other": "4"
+        },
+        {
+          "field": "hc_sinkhorn_iters",
+          "v1214": null,
+          "other": "20"
+        },
+        {
+          "field": "head_dim",
+          "v1214": null,
+          "other": "512"
+        },
+        {
+          "field": "hidden_act",
+          "v1214": null,
+          "other": "silu"
+        },
+        {
+          "field": "hidden_size",
+          "v1214": null,
+          "other": "4096"
+        },
+        {
+          "field": "image_token_id",
+          "v1214": "129264",
+          "other": null
+        },
+        {
+          "field": "index_head_dim",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "index_n_heads",
+          "v1214": null,
+          "other": "64"
+        },
+        {
+          "field": "index_topk",
+          "v1214": null,
+          "other": "512"
+        },
+        {
+          "field": "initializer_range",
+          "v1214": null,
+          "other": "0.02"
+        },
+        {
+          "field": "max_position_embeddings",
+          "v1214": null,
+          "other": "1048576"
+        },
+        {
+          "field": "model_type",
+          "v1214": "deepseek_v41",
+          "other": "deepseek_v4"
+        },
+        {
+          "field": "moe_intermediate_size",
+          "v1214": null,
+          "other": "2048"
+        },
+        {
+          "field": "n_routed_experts",
+          "v1214": null,
+          "other": "256"
+        },
+        {
+          "field": "n_shared_experts",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "norm_topk_prob",
+          "v1214": null,
+          "other": "true"
+        },
+        {
+          "field": "num_attention_heads",
+          "v1214": null,
+          "other": "64"
+        },
+        {
+          "field": "num_experts_per_tok",
+          "v1214": null,
+          "other": "6"
+        },
+        {
+          "field": "num_hash_layers",
+          "v1214": null,
+          "other": "3"
+        },
+        {
+          "field": "num_hidden_layers",
+          "v1214": null,
+          "other": "43"
+        },
+        {
+          "field": "num_key_value_heads",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "num_nextn_predict_layers",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "o_groups",
+          "v1214": null,
+          "other": "8"
+        },
+        {
+          "field": "o_lora_rank",
+          "v1214": null,
+          "other": "1024"
+        },
+        {
+          "field": "pad_token_id",
+          "v1214": "2",
+          "other": null
+        },
+        {
+          "field": "q_lora_rank",
+          "v1214": null,
+          "other": "1024"
+        },
+        {
+          "field": "qk_rope_head_dim",
+          "v1214": null,
+          "other": "64"
+        },
+        {
+          "field": "quantization_config.expert_dtype",
+          "v1214": "fp4",
+          "other": null
+        },
+        {
+          "field": "quantization_config.fmt",
+          "v1214": null,
+          "other": "e4m3"
+        },
+        {
+          "field": "quantization_config.weight_block_size",
+          "v1214": "[32,32]",
+          "other": "[128,128]"
+        },
+        {
+          "field": "rms_norm_eps",
+          "v1214": null,
+          "other": "1e-06"
+        },
+        {
+          "field": "rope_scaling.beta_fast",
+          "v1214": null,
+          "other": "32"
+        },
+        {
+          "field": "rope_scaling.beta_slow",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "rope_scaling.factor",
+          "v1214": null,
+          "other": "16"
+        },
+        {
+          "field": "rope_scaling.original_max_position_embeddings",
+          "v1214": null,
+          "other": "65536"
+        },
+        {
+          "field": "rope_scaling.type",
+          "v1214": null,
+          "other": "yarn"
+        },
+        {
+          "field": "rope_theta",
+          "v1214": null,
+          "other": "10000"
+        },
+        {
+          "field": "routed_scaling_factor",
+          "v1214": null,
+          "other": "1.5"
+        },
+        {
+          "field": "scoring_func",
+          "v1214": null,
+          "other": "sqrtsoftplus"
+        },
+        {
+          "field": "sliding_window",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "swiglu_limit",
+          "v1214": null,
+          "other": "10.0"
+        },
+        {
+          "field": "text_config.attention_bias",
+          "v1214": "false",
+          "other": null
+        },
+        {
+          "field": "text_config.attention_dropout",
+          "v1214": "0.0",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_block_size",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_source_layer_id",
+          "v1214": "20",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_topk_blocks",
+          "v1214": "2048",
+          "other": null
+        },
+        {
+          "field": "text_config.compress_ratios",
+          "v1214": "[0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0]",
+          "other": null
+        },
+        {
+          "field": "text_config.compress_rope_theta",
+          "v1214": "160000",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_block_size",
+          "v1214": "5",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_markov_rank",
+          "v1214": "256",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_n_routed_experts",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_noise_token_id",
+          "v1214": "128799",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_num_experts_per_tok",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_target_layer_ids",
+          "v1214": "[37,38,39]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_compressed_vocab_size",
+          "v1214": "99092",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_head_dim",
+          "v1214": "256",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_layer_ids",
+          "v1214": "[1,14]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_max_ngram_size",
+          "v1214": "4",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_n_heads",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_num_embeddings",
+          "v1214": "[384006168,384016682]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_pad_token_id",
+          "v1214": "2",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_vocab_size",
+          "v1214": "16000000",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_eps",
+          "v1214": "1e-06",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_mult",
+          "v1214": "4",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_sinkhorn_iters",
+          "v1214": "20",
+          "other": null
+        },
+        {
+          "field": "text_config.head_dim",
+          "v1214": "512",
+          "other": null
+        },
+        {
+          "field": "text_config.hidden_act",
+          "v1214": "silu",
+          "other": null
+        },
+        {
+          "field": "text_config.hidden_size",
+          "v1214": "5120",
+          "other": null
+        },
+        {
+          "field": "text_config.index_head_dim",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.index_n_heads",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "text_config.index_source_layer_ids",
+          "v1214": "[2,8,14,20,24,28,32,36]",
+          "other": null
+        },
+        {
+          "field": "text_config.index_topk",
+          "v1214": "512",
+          "other": null
+        },
+        {
+          "field": "text_config.initializer_range",
+          "v1214": "0.02",
+          "other": null
+        },
+        {
+          "field": "text_config.kv_source_layer_ids",
+          "v1214": "[2,8,14,20]",
+          "other": null
+        },
+        {
+          "field": "text_config.max_position_embeddings",
+          "v1214": "1048576",
+          "other": null
+        },
+        {
+          "field": "text_config.model_type",
+          "v1214": "deepseek_v41_text",
+          "other": null
+        },
+        {
+          "field": "text_config.moe_intermediate_size",
+          "v1214": "2304",
+          "other": null
+        },
+        {
+          "field": "text_config.n_routed_experts",
+          "v1214": "384",
+          "other": null
+        },
+        {
+          "field": "text_config.n_shared_experts",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.norm_topk_prob",
+          "v1214": "true",
+          "other": null
+        },
+        {
+          "field": "text_config.num_attention_heads",
+          "v1214": "64",
+          "other": null
+        },
+        {
+          "field": "text_config.num_experts_per_tok",
+          "v1214": "6",
+          "other": null
+        },
+        {
+          "field": "text_config.num_hidden_layers",
+          "v1214": "40",
+          "other": null
+        },
+        {
+          "field": "text_config.num_key_value_heads",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.num_nextn_predict_layers",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "text_config.o_groups",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.o_lora_rank",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "text_config.q_lora_rank",
+          "v1214": "1280",
+          "other": null
+        },
+        {
+          "field": "text_config.qk_rope_head_dim",
+          "v1214": "64",
+          "other": null
+        },
+        {
+          "field": "text_config.rms_norm_eps",
+          "v1214": "1e-20",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.beta_fast",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.beta_slow",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.factor",
+          "v1214": "16",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.original_max_position_embeddings",
+          "v1214": "65536",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.rope_type",
+          "v1214": "yarn",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_theta",
+          "v1214": "10000",
+          "other": null
+        },
+        {
+          "field": "text_config.routed_scaling_factor",
+          "v1214": "1.5",
+          "other": null
+        },
+        {
+          "field": "text_config.scoring_func",
+          "v1214": "sqrtsoftplus",
+          "other": null
+        },
+        {
+          "field": "text_config.sliding_window",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.swiglu_limit",
+          "v1214": "10.0",
+          "other": null
+        },
+        {
+          "field": "text_config.tie_word_embeddings",
+          "v1214": "false",
+          "other": null
+        },
+        {
+          "field": "text_config.topk_method",
+          "v1214": "noaux_tc",
+          "other": null
+        },
+        {
+          "field": "text_config.use_cache",
+          "v1214": "true",
+          "other": null
+        },
+        {
+          "field": "text_config.vocab_size",
+          "v1214": "129280",
+          "other": null
+        },
+        {
+          "field": "tie_word_embeddings",
+          "v1214": null,
+          "other": "false"
+        },
+        {
+          "field": "topk_method",
+          "v1214": null,
+          "other": "noaux_tc"
+        },
+        {
+          "field": "torch_dtype",
+          "v1214": null,
+          "other": "bfloat16"
+        },
+        {
+          "field": "transformers_version",
+          "v1214": "5.6.0",
+          "other": "4.57.1"
+        },
+        {
+          "field": "use_cache",
+          "v1214": null,
+          "other": "true"
+        },
+        {
+          "field": "vision_config.downsample_ratio",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "vision_config.hidden_size",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "vision_config.intermediate_size",
+          "v1214": "2816",
+          "other": null
+        },
+        {
+          "field": "vision_config.max_image_tokens",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "vision_config.max_wh_ratio",
+          "v1214": "null",
+          "other": null
+        },
+        {
+          "field": "vision_config.min_pixels",
+          "v1214": "295936",
+          "other": null
+        },
+        {
+          "field": "vision_config.model_type",
+          "v1214": "deepseek_v41_vision",
+          "other": null
+        },
+        {
+          "field": "vision_config.num_attention_heads",
+          "v1214": "16",
+          "other": null
+        },
+        {
+          "field": "vision_config.num_hidden_layers",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "vision_config.patch_size",
+          "v1214": "14",
+          "other": null
+        },
+        {
+          "field": "vision_config.rope_theta",
+          "v1214": "10000",
+          "other": null
+        },
+        {
+          "field": "vocab_size",
+          "v1214": null,
+          "other": "129280"
+        }
+      ]
+    },
+    "v4_pro": {
+      "identical_bytes": false,
+      "n_field_diffs": 129,
+      "diffs": [
+        {
+          "field": "architectures",
+          "v1214": "[\"DeepseekV41ForCausalLM\"]",
+          "other": "[\"DeepseekV4ForCausalLM\"]"
+        },
+        {
+          "field": "attention_bias",
+          "v1214": null,
+          "other": "false"
+        },
+        {
+          "field": "attention_dropout",
+          "v1214": null,
+          "other": "0.0"
+        },
+        {
+          "field": "compress_ratios",
+          "v1214": null,
+          "other": "[128,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,128,4,0]"
+        },
+        {
+          "field": "compress_rope_theta",
+          "v1214": null,
+          "other": "160000"
+        },
+        {
+          "field": "dtype",
+          "v1214": "bfloat16",
+          "other": null
+        },
+        {
+          "field": "expert_dtype",
+          "v1214": null,
+          "other": "fp4"
+        },
+        {
+          "field": "hc_eps",
+          "v1214": null,
+          "other": "1e-06"
+        },
+        {
+          "field": "hc_mult",
+          "v1214": null,
+          "other": "4"
+        },
+        {
+          "field": "hc_sinkhorn_iters",
+          "v1214": null,
+          "other": "20"
+        },
+        {
+          "field": "head_dim",
+          "v1214": null,
+          "other": "512"
+        },
+        {
+          "field": "hidden_act",
+          "v1214": null,
+          "other": "silu"
+        },
+        {
+          "field": "hidden_size",
+          "v1214": null,
+          "other": "7168"
+        },
+        {
+          "field": "image_token_id",
+          "v1214": "129264",
+          "other": null
+        },
+        {
+          "field": "index_head_dim",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "index_n_heads",
+          "v1214": null,
+          "other": "64"
+        },
+        {
+          "field": "index_topk",
+          "v1214": null,
+          "other": "1024"
+        },
+        {
+          "field": "initializer_range",
+          "v1214": null,
+          "other": "0.02"
+        },
+        {
+          "field": "max_position_embeddings",
+          "v1214": null,
+          "other": "1048576"
+        },
+        {
+          "field": "model_type",
+          "v1214": "deepseek_v41",
+          "other": "deepseek_v4"
+        },
+        {
+          "field": "moe_intermediate_size",
+          "v1214": null,
+          "other": "3072"
+        },
+        {
+          "field": "n_routed_experts",
+          "v1214": null,
+          "other": "384"
+        },
+        {
+          "field": "n_shared_experts",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "norm_topk_prob",
+          "v1214": null,
+          "other": "true"
+        },
+        {
+          "field": "num_attention_heads",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "num_experts_per_tok",
+          "v1214": null,
+          "other": "6"
+        },
+        {
+          "field": "num_hash_layers",
+          "v1214": null,
+          "other": "3"
+        },
+        {
+          "field": "num_hidden_layers",
+          "v1214": null,
+          "other": "61"
+        },
+        {
+          "field": "num_key_value_heads",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "num_nextn_predict_layers",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "o_groups",
+          "v1214": null,
+          "other": "16"
+        },
+        {
+          "field": "o_lora_rank",
+          "v1214": null,
+          "other": "1024"
+        },
+        {
+          "field": "pad_token_id",
+          "v1214": "2",
+          "other": null
+        },
+        {
+          "field": "q_lora_rank",
+          "v1214": null,
+          "other": "1536"
+        },
+        {
+          "field": "qk_rope_head_dim",
+          "v1214": null,
+          "other": "64"
+        },
+        {
+          "field": "quantization_config.expert_dtype",
+          "v1214": "fp4",
+          "other": null
+        },
+        {
+          "field": "quantization_config.fmt",
+          "v1214": null,
+          "other": "e4m3"
+        },
+        {
+          "field": "quantization_config.weight_block_size",
+          "v1214": "[32,32]",
+          "other": "[128,128]"
+        },
+        {
+          "field": "rms_norm_eps",
+          "v1214": null,
+          "other": "1e-06"
+        },
+        {
+          "field": "rope_scaling.beta_fast",
+          "v1214": null,
+          "other": "32"
+        },
+        {
+          "field": "rope_scaling.beta_slow",
+          "v1214": null,
+          "other": "1"
+        },
+        {
+          "field": "rope_scaling.factor",
+          "v1214": null,
+          "other": "16"
+        },
+        {
+          "field": "rope_scaling.original_max_position_embeddings",
+          "v1214": null,
+          "other": "65536"
+        },
+        {
+          "field": "rope_scaling.type",
+          "v1214": null,
+          "other": "yarn"
+        },
+        {
+          "field": "rope_theta",
+          "v1214": null,
+          "other": "10000"
+        },
+        {
+          "field": "routed_scaling_factor",
+          "v1214": null,
+          "other": "2.5"
+        },
+        {
+          "field": "scoring_func",
+          "v1214": null,
+          "other": "sqrtsoftplus"
+        },
+        {
+          "field": "sliding_window",
+          "v1214": null,
+          "other": "128"
+        },
+        {
+          "field": "swiglu_limit",
+          "v1214": null,
+          "other": "10.0"
+        },
+        {
+          "field": "text_config.attention_bias",
+          "v1214": "false",
+          "other": null
+        },
+        {
+          "field": "text_config.attention_dropout",
+          "v1214": "0.0",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_block_size",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_source_layer_id",
+          "v1214": "20",
+          "other": null
+        },
+        {
+          "field": "text_config.candidate_topk_blocks",
+          "v1214": "2048",
+          "other": null
+        },
+        {
+          "field": "text_config.compress_ratios",
+          "v1214": "[0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0]",
+          "other": null
+        },
+        {
+          "field": "text_config.compress_rope_theta",
+          "v1214": "160000",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_block_size",
+          "v1214": "5",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_markov_rank",
+          "v1214": "256",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_n_routed_experts",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_noise_token_id",
+          "v1214": "128799",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_num_experts_per_tok",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "text_config.dspark_target_layer_ids",
+          "v1214": "[37,38,39]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_compressed_vocab_size",
+          "v1214": "99092",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_head_dim",
+          "v1214": "256",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_layer_ids",
+          "v1214": "[1,14]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_max_ngram_size",
+          "v1214": "4",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_n_heads",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_num_embeddings",
+          "v1214": "[384006168,384016682]",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_pad_token_id",
+          "v1214": "2",
+          "other": null
+        },
+        {
+          "field": "text_config.engram_vocab_size",
+          "v1214": "16000000",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_eps",
+          "v1214": "1e-06",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_mult",
+          "v1214": "4",
+          "other": null
+        },
+        {
+          "field": "text_config.hc_sinkhorn_iters",
+          "v1214": "20",
+          "other": null
+        },
+        {
+          "field": "text_config.head_dim",
+          "v1214": "512",
+          "other": null
+        },
+        {
+          "field": "text_config.hidden_act",
+          "v1214": "silu",
+          "other": null
+        },
+        {
+          "field": "text_config.hidden_size",
+          "v1214": "5120",
+          "other": null
+        },
+        {
+          "field": "text_config.index_head_dim",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.index_n_heads",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "text_config.index_source_layer_ids",
+          "v1214": "[2,8,14,20,24,28,32,36]",
+          "other": null
+        },
+        {
+          "field": "text_config.index_topk",
+          "v1214": "512",
+          "other": null
+        },
+        {
+          "field": "text_config.initializer_range",
+          "v1214": "0.02",
+          "other": null
+        },
+        {
+          "field": "text_config.kv_source_layer_ids",
+          "v1214": "[2,8,14,20]",
+          "other": null
+        },
+        {
+          "field": "text_config.max_position_embeddings",
+          "v1214": "1048576",
+          "other": null
+        },
+        {
+          "field": "text_config.model_type",
+          "v1214": "deepseek_v41_text",
+          "other": null
+        },
+        {
+          "field": "text_config.moe_intermediate_size",
+          "v1214": "2304",
+          "other": null
+        },
+        {
+          "field": "text_config.n_routed_experts",
+          "v1214": "384",
+          "other": null
+        },
+        {
+          "field": "text_config.n_shared_experts",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.norm_topk_prob",
+          "v1214": "true",
+          "other": null
+        },
+        {
+          "field": "text_config.num_attention_heads",
+          "v1214": "64",
+          "other": null
+        },
+        {
+          "field": "text_config.num_experts_per_tok",
+          "v1214": "6",
+          "other": null
+        },
+        {
+          "field": "text_config.num_hidden_layers",
+          "v1214": "40",
+          "other": null
+        },
+        {
+          "field": "text_config.num_key_value_heads",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.num_nextn_predict_layers",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "text_config.o_groups",
+          "v1214": "8",
+          "other": null
+        },
+        {
+          "field": "text_config.o_lora_rank",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "text_config.q_lora_rank",
+          "v1214": "1280",
+          "other": null
+        },
+        {
+          "field": "text_config.qk_rope_head_dim",
+          "v1214": "64",
+          "other": null
+        },
+        {
+          "field": "text_config.rms_norm_eps",
+          "v1214": "1e-20",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.beta_fast",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.beta_slow",
+          "v1214": "1",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.factor",
+          "v1214": "16",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.original_max_position_embeddings",
+          "v1214": "65536",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_scaling.rope_type",
+          "v1214": "yarn",
+          "other": null
+        },
+        {
+          "field": "text_config.rope_theta",
+          "v1214": "10000",
+          "other": null
+        },
+        {
+          "field": "text_config.routed_scaling_factor",
+          "v1214": "1.5",
+          "other": null
+        },
+        {
+          "field": "text_config.scoring_func",
+          "v1214": "sqrtsoftplus",
+          "other": null
+        },
+        {
+          "field": "text_config.sliding_window",
+          "v1214": "128",
+          "other": null
+        },
+        {
+          "field": "text_config.swiglu_limit",
+          "v1214": "10.0",
+          "other": null
+        },
+        {
+          "field": "text_config.tie_word_embeddings",
+          "v1214": "false",
+          "other": null
+        },
+        {
+          "field": "text_config.topk_method",
+          "v1214": "noaux_tc",
+          "other": null
+        },
+        {
+          "field": "text_config.use_cache",
+          "v1214": "true",
+          "other": null
+        },
+        {
+          "field": "text_config.vocab_size",
+          "v1214": "129280",
+          "other": null
+        },
+        {
+          "field": "tie_word_embeddings",
+          "v1214": null,
+          "other": "false"
+        },
+        {
+          "field": "topk_method",
+          "v1214": null,
+          "other": "noaux_tc"
+        },
+        {
+          "field": "torch_dtype",
+          "v1214": null,
+          "other": "bfloat16"
+        },
+        {
+          "field": "transformers_version",
+          "v1214": "5.6.0",
+          "other": "4.57.1"
+        },
+        {
+          "field": "use_cache",
+          "v1214": null,
+          "other": "true"
+        },
+        {
+          "field": "vision_config.downsample_ratio",
+          "v1214": "3",
+          "other": null
+        },
+        {
+          "field": "vision_config.hidden_size",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "vision_config.intermediate_size",
+          "v1214": "2816",
+          "other": null
+        },
+        {
+          "field": "vision_config.max_image_tokens",
+          "v1214": "1024",
+          "other": null
+        },
+        {
+          "field": "vision_config.max_wh_ratio",
+          "v1214": "null",
+          "other": null
+        },
+        {
+          "field": "vision_config.min_pixels",
+          "v1214": "295936",
+          "other": null
+        },
+        {
+          "field": "vision_config.model_type",
+          "v1214": "deepseek_v41_vision",
+          "other": null
+        },
+        {
+          "field": "vision_config.num_attention_heads",
+          "v1214": "16",
+          "other": null
+        },
+        {
+          "field": "vision_config.num_hidden_layers",
+          "v1214": "32",
+          "other": null
+        },
+        {
+          "field": "vision_config.patch_size",
+          "v1214": "14",
+          "other": null
+        },
+        {
+          "field": "vision_config.rope_theta",
+          "v1214": "10000",
+          "other": null
+        },
+        {
+          "field": "vocab_size",
+          "v1214": null,
+          "other": "129280"
+        }
+      ]
+    },
+    "v41": {
+      "identical_bytes": true,
+      "n_field_diffs": 0,
+      "diffs": []
+    },
+    "v41_1017": {
+      "identical_bytes": true,
+      "n_field_diffs": 0,
+      "diffs": []
+    }
+  }
+}

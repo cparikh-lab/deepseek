@@ -1,0 +1,1272 @@
+{
+  "deepseek/deepseek-v4.1-flash-1214": [
+    {
+      "provider_name": "Together",
+      "provider_display_name": "Together Spot",
+      "tag": "together/spot",
+      "quantization": "unknown",
+      "p50_latency_ms": 305.0,
+      "p50_throughput_tok_s": 240.0
+    },
+    {
+      "provider_name": "Alchemy",
+      "provider_display_name": "Alchemy",
+      "tag": "alchemy/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 298.5,
+      "p50_throughput_tok_s": 227.0
+    },
+    {
+      "provider_name": "Parasail",
+      "provider_display_name": "Parasail",
+      "tag": "parasail/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 624.0,
+      "p50_throughput_tok_s": 174.0
+    },
+    {
+      "provider_name": "Morph",
+      "provider_display_name": "Morph",
+      "tag": "morph/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 472.0,
+      "p50_throughput_tok_s": 187.0
+    },
+    {
+      "provider_name": "Particle AI",
+      "provider_display_name": "Particle AI",
+      "tag": "particle-ai/us",
+      "quantization": "fp8",
+      "p50_latency_ms": 256.0,
+      "p50_throughput_tok_s": 172.0
+    },
+    {
+      "provider_name": "Pearl Research",
+      "provider_display_name": "Pearl Research",
+      "tag": "pearl-research/fp4",
+      "quantization": "fp4",
+      "p50_latency_ms": 708.5,
+      "p50_throughput_tok_s": 163.0
+    },
+    {
+      "provider_name": "Sail Research",
+      "provider_display_name": "Sail Research",
+      "tag": "sail-research/fp4/us",
+      "quantization": "fp4",
+      "p50_latency_ms": 785.0,
+      "p50_throughput_tok_s": 166.0
+    },
+    {
+      "provider_name": "Krea",
+      "provider_display_name": "Krea",
+      "tag": "krea/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 556.0,
+      "p50_throughput_tok_s": 175.0
+    },
+    {
+      "provider_name": "DeepInfra",
+      "provider_display_name": "DeepInfra",
+      "tag": "deepinfra/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 480.0,
+      "p50_throughput_tok_s": 146.0
+    },
+    {
+      "provider_name": "Doubleword",
+      "provider_display_name": "Doubleword",
+      "tag": "doubleword/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 676.0,
+      "p50_throughput_tok_s": 157.0
+    },
+    {
+      "provider_name": "Sail Research",
+      "provider_display_name": "Sail Research",
+      "tag": "sail-research/fp4",
+      "quantization": "fp4",
+      "p50_latency_ms": 808.0,
+      "p50_throughput_tok_s": 160.0
+    },
+    {
+      "provider_name": "Cohere",
+      "provider_display_name": "Cohere",
+      "tag": "cohere/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 578.0,
+      "p50_throughput_tok_s": 174.0
+    },
+    {
+      "provider_name": "Anyscale",
+      "provider_display_name": "Anyscale",
+      "tag": "anyscale",
+      "quantization": "unknown",
+      "p50_latency_ms": 419.0,
+      "p50_throughput_tok_s": 162.0
+    },
+    {
+      "provider_name": "Ionstream",
+      "provider_display_name": "Ionstream",
+      "tag": "ionstream",
+      "quantization": "unknown",
+      "p50_latency_ms": 421.0,
+      "p50_throughput_tok_s": 137.0
+    },
+    {
+      "provider_name": "Reka",
+      "provider_display_name": "Reka AI",
+      "tag": "reka",
+      "quantization": "unknown",
+      "p50_latency_ms": 396.0,
+      "p50_throughput_tok_s": 216.0
+    },
+    {
+      "provider_name": "PrimeIntellect",
+      "provider_display_name": "Prime Intellect",
+      "tag": "primeintellect",
+      "quantization": "unknown",
+      "p50_latency_ms": 445.5,
+      "p50_throughput_tok_s": 214.0
+    },
+    {
+      "provider_name": "River",
+      "provider_display_name": "River",
+      "tag": "river",
+      "quantization": "unknown",
+      "p50_latency_ms": 466.5,
+      "p50_throughput_tok_s": 191.0
+    },
+    {
+      "provider_name": "Nex AGI",
+      "provider_display_name": "Nex AGI",
+      "tag": "nex-agi",
+      "quantization": "unknown",
+      "p50_latency_ms": 956.0,
+      "p50_throughput_tok_s": 156.0
+    },
+    {
+      "provider_name": "Inworld",
+      "provider_display_name": "Inworld",
+      "tag": "inworld/us",
+      "quantization": "unknown",
+      "p50_latency_ms": 484.0,
+      "p50_throughput_tok_s": 155.5
+    },
+    {
+      "provider_name": "Doubleword",
+      "provider_display_name": "Doubleword",
+      "tag": "doubleword/fp8/us",
+      "quantization": "fp8",
+      "p50_latency_ms": 533.0,
+      "p50_throughput_tok_s": 162.0
+    },
+    {
+      "provider_name": "InferenceNet",
+      "provider_display_name": "inference.net",
+      "tag": "inference-net/fp8/us",
+      "quantization": "fp8",
+      "p50_latency_ms": 1089.0,
+      "p50_throughput_tok_s": 149.5
+    },
+    {
+      "provider_name": "Hyperbolic",
+      "provider_display_name": "Hyperbolic",
+      "tag": "hyperbolic/fp4",
+      "quantization": "fp4",
+      "p50_latency_ms": 1546.5,
+      "p50_throughput_tok_s": 133.0
+    },
+    {
+      "provider_name": "CoreWeave",
+      "provider_display_name": "CoreWeave",
+      "tag": "coreweave/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 553.0,
+      "p50_throughput_tok_s": 242.0
+    },
+    {
+      "provider_name": "Wafer",
+      "provider_display_name": "Wafer",
+      "tag": "wafer/us",
+      "quantization": "mxfp4",
+      "p50_latency_ms": 186.0,
+      "p50_throughput_tok_s": 133.0
+    },
+    {
+      "provider_name": "InferenceNet",
+      "provider_display_name": "inference.net",
+      "tag": "inference-net/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 918.0,
+      "p50_throughput_tok_s": 129.0
+    },
+    {
+      "provider_name": "PrimaLabs",
+      "provider_display_name": "PrimaLabs",
+      "tag": "primalabs/mxfp4",
+      "quantization": "mxfp4",
+      "p50_latency_ms": 703.0,
+      "p50_throughput_tok_s": 120.0
+    },
+    {
+      "provider_name": "ModelRun",
+      "provider_display_name": "ModelRun [by Modular]",
+      "tag": "modelrun/fp4",
+      "quantization": "fp4",
+      "p50_latency_ms": 1051.5,
+      "p50_throughput_tok_s": 97.0
+    },
+    {
+      "provider_name": "Pareto Inference",
+      "provider_display_name": "Pareto Inference",
+      "tag": "pareto-inference/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 936.0,
+      "p50_throughput_tok_s": 98.0
+    },
+    {
+      "provider_name": "Makora",
+      "provider_display_name": "Makora",
+      "tag": "makora/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 286.0,
+      "p50_throughput_tok_s": 120.0
+    },
+    {
+      "provider_name": "Cloudflare",
+      "provider_display_name": "Cloudflare",
+      "tag": "cloudflare/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 738.0,
+      "p50_throughput_tok_s": 95.0
+    },
+    {
+      "provider_name": "DekaLLM",
+      "provider_display_name": "DekaLLM",
+      "tag": "dekallm",
+      "quantization": "unknown",
+      "p50_latency_ms": 970.5,
+      "p50_throughput_tok_s": 114.0
+    },
+    {
+      "provider_name": "DigitalOcean",
+      "provider_display_name": "DigitalOcean",
+      "tag": "digitalocean",
+      "quantization": "unknown",
+      "p50_latency_ms": 927.0,
+      "p50_throughput_tok_s": 171.0
+    },
+    {
+      "provider_name": "Relace",
+      "provider_display_name": "Relace",
+      "tag": "relace/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 828.0,
+      "p50_throughput_tok_s": 129.0
+    },
+    {
+      "provider_name": "Wafer",
+      "provider_display_name": "Wafer",
+      "tag": "wafer/mxfp4",
+      "quantization": "mxfp4",
+      "p50_latency_ms": 226.0,
+      "p50_throughput_tok_s": 135.0
+    },
+    {
+      "provider_name": "Friendli",
+      "provider_display_name": "Friendli",
+      "tag": "friendli",
+      "quantization": "unknown",
+      "p50_latency_ms": 353.0,
+      "p50_throughput_tok_s": 326.0
+    },
+    {
+      "provider_name": "Relace",
+      "provider_display_name": "Relace",
+      "tag": "relace/fp8/us",
+      "quantization": "fp8",
+      "p50_latency_ms": 622.0,
+      "p50_throughput_tok_s": 118.0
+    },
+    {
+      "provider_name": "Alibaba",
+      "provider_display_name": "Alibaba Cloud Int.",
+      "tag": "alibaba",
+      "quantization": "unknown",
+      "p50_latency_ms": 598.0,
+      "p50_throughput_tok_s": 153.0
+    },
+    {
+      "provider_name": "Tenstorrent",
+      "provider_display_name": "Tenstorrent",
+      "tag": "tenstorrent/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 1234.0,
+      "p50_throughput_tok_s": 249.0
+    },
+    {
+      "provider_name": "Inceptron",
+      "provider_display_name": "Inceptron",
+      "tag": "inceptron/fp4",
+      "quantization": "fp4",
+      "p50_latency_ms": 883.0,
+      "p50_throughput_tok_s": 113.0
+    },
+    {
+      "provider_name": "SiliconFlow",
+      "provider_display_name": "SiliconFlow",
+      "tag": "siliconflow/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 907.0,
+      "p50_throughput_tok_s": 83.0
+    },
+    {
+      "provider_name": "Venice",
+      "provider_display_name": "Venice",
+      "tag": "venice/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 717.0,
+      "p50_throughput_tok_s": 127.0
+    },
+    {
+      "provider_name": "Crusoe",
+      "provider_display_name": "Crusoe",
+      "tag": "crusoe/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 309.0,
+      "p50_throughput_tok_s": 328.0
+    },
+    {
+      "provider_name": "Modal",
+      "provider_display_name": "Modal",
+      "tag": "modal/fast",
+      "quantization": "unknown",
+      "p50_latency_ms": 322.5,
+      "p50_throughput_tok_s": 375.0
+    },
+    {
+      "provider_name": "Modal",
+      "provider_display_name": "Modal",
+      "tag": "modal",
+      "quantization": "unknown",
+      "p50_latency_ms": 830.0,
+      "p50_throughput_tok_s": 108.0
+    },
+    {
+      "provider_name": "Doubleword",
+      "provider_display_name": "Doubleword",
+      "tag": "doubleword/fp8/eu",
+      "quantization": "fp8",
+      "p50_latency_ms": 815.5,
+      "p50_throughput_tok_s": 128.0
+    },
+    {
+      "provider_name": "DeepSeek",
+      "provider_display_name": "DeepSeek",
+      "tag": "deepseek",
+      "quantization": "unknown",
+      "p50_latency_ms": 648.0,
+      "p50_throughput_tok_s": 173.0
+    },
+    {
+      "provider_name": "Together",
+      "provider_display_name": "Together",
+      "tag": "together",
+      "quantization": "unknown",
+      "p50_latency_ms": 557.0,
+      "p50_throughput_tok_s": 247.0
+    },
+    {
+      "provider_name": "Together",
+      "provider_display_name": "Together",
+      "tag": "together/us",
+      "quantization": "unknown",
+      "p50_latency_ms": 304.5,
+      "p50_throughput_tok_s": 212.0
+    },
+    {
+      "provider_name": "Featherless",
+      "provider_display_name": "Featherless",
+      "tag": "featherless/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 1122.5,
+      "p50_throughput_tok_s": 113.0
+    },
+    {
+      "provider_name": "Together",
+      "provider_display_name": "Together",
+      "tag": "together/fast",
+      "quantization": "unknown",
+      "p50_latency_ms": 479.0,
+      "p50_throughput_tok_s": 387.0
+    },
+    {
+      "provider_name": "Particle AI",
+      "provider_display_name": "Particle AI",
+      "tag": "particle-ai/us/fast",
+      "quantization": "fp8",
+      "p50_latency_ms": 279.0,
+      "p50_throughput_tok_s": 418.0
+    },
+    {
+      "provider_name": "Morph",
+      "provider_display_name": "Morph",
+      "tag": "morph/fast",
+      "quantization": "fp8",
+      "p50_latency_ms": 237.0,
+      "p50_throughput_tok_s": 441.0
+    },
+    {
+      "provider_name": "InferenceNet",
+      "provider_display_name": "inference.net",
+      "tag": "inference-net/us/fast",
+      "quantization": "fp8",
+      "p50_latency_ms": 306.5,
+      "p50_throughput_tok_s": 379.0
+    },
+    {
+      "provider_name": "InferenceNet",
+      "provider_display_name": "inference.net",
+      "tag": "inference-net/fast",
+      "quantization": "fp8",
+      "p50_latency_ms": 348.5,
+      "p50_throughput_tok_s": 380.0
+    },
+    {
+      "provider_name": "Confidential AI",
+      "provider_display_name": "Confidential AI",
+      "tag": "confidential-ai/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 1412.0,
+      "p50_throughput_tok_s": 70.0
+    },
+    {
+      "provider_name": "Doubleword",
+      "provider_display_name": "Doubleword",
+      "tag": "doubleword/us/fast",
+      "quantization": "fp8",
+      "p50_latency_ms": 535.0,
+      "p50_throughput_tok_s": 238.5
+    },
+    {
+      "provider_name": "Nebius",
+      "provider_display_name": "Nebius Token Factory",
+      "tag": "nebius/fp4",
+      "quantization": "fp4",
+      "p50_latency_ms": null,
+      "p50_throughput_tok_s": null
+    },
+    {
+      "provider_name": "Doubleword",
+      "provider_display_name": "Doubleword",
+      "tag": "doubleword/fast",
+      "quantization": "fp8",
+      "p50_latency_ms": 405.0,
+      "p50_throughput_tok_s": 407.0
+    },
+    {
+      "provider_name": "Inferact vLLM",
+      "provider_display_name": "Inferact vLLM",
+      "tag": "inferact-vllm/fast",
+      "quantization": "unknown",
+      "p50_latency_ms": 355.5,
+      "p50_throughput_tok_s": 452.0
+    },
+    {
+      "provider_name": "Chutes",
+      "provider_display_name": "Chutes",
+      "tag": "chutes/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 1415.0,
+      "p50_throughput_tok_s": 87.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks Spot",
+      "tag": "fireworks/spot",
+      "quantization": "unknown",
+      "p50_latency_ms": 665.0,
+      "p50_throughput_tok_s": 217.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks Spot",
+      "tag": "fireworks/us/spot",
+      "quantization": "unknown",
+      "p50_latency_ms": 483.0,
+      "p50_throughput_tok_s": 169.0
+    },
+    {
+      "provider_name": "Baidu",
+      "provider_display_name": "Baidu Qianfan",
+      "tag": "baidu",
+      "quantization": "unknown",
+      "p50_latency_ms": 1380.0,
+      "p50_throughput_tok_s": 130.0
+    },
+    {
+      "provider_name": "StepFun",
+      "provider_display_name": "StepFun",
+      "tag": "stepfun/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 799.5,
+      "p50_throughput_tok_s": 165.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks",
+      "tag": "fireworks",
+      "quantization": "unknown",
+      "p50_latency_ms": 577.0,
+      "p50_throughput_tok_s": 227.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks",
+      "tag": "fireworks/us",
+      "quantization": "unknown",
+      "p50_latency_ms": 597.0,
+      "p50_throughput_tok_s": 172.0
+    },
+    {
+      "provider_name": "BaseTen",
+      "provider_display_name": "Baseten",
+      "tag": "baseten/us",
+      "quantization": "unknown",
+      "p50_latency_ms": 597.0,
+      "p50_throughput_tok_s": 199.0
+    },
+    {
+      "provider_name": "BaseTen",
+      "provider_display_name": "Baseten",
+      "tag": "baseten",
+      "quantization": "unknown",
+      "p50_latency_ms": 619.0,
+      "p50_throughput_tok_s": 198.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks",
+      "tag": "fireworks/flex",
+      "quantization": "unknown",
+      "p50_latency_ms": 1901.0,
+      "p50_throughput_tok_s": 81.0
+    },
+    {
+      "provider_name": "StreamLake",
+      "provider_display_name": "StreamLake",
+      "tag": "streamlake/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 5707.0,
+      "p50_throughput_tok_s": 59.5
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks Spot",
+      "tag": "fireworks/spot/flex",
+      "quantization": "unknown",
+      "p50_latency_ms": null,
+      "p50_throughput_tok_s": null
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks",
+      "tag": "fireworks/ultrafast",
+      "quantization": "unknown",
+      "p50_latency_ms": 465.0,
+      "p50_throughput_tok_s": 306.0
+    },
+    {
+      "provider_name": "BaseTen",
+      "provider_display_name": "Baseten",
+      "tag": "baseten/fast",
+      "quantization": "unknown",
+      "p50_latency_ms": 861.0,
+      "p50_throughput_tok_s": 308.5
+    }
+  ],
+  "deepseek/deepseek-v4.1-flash-1017": [
+    {
+      "provider_name": "StepFun",
+      "provider_display_name": "StepFun",
+      "tag": "stepfun/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 682.0,
+      "p50_throughput_tok_s": 181.0
+    },
+    {
+      "provider_name": "Relace",
+      "provider_display_name": "Relace",
+      "tag": "relace/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 579.5,
+      "p50_throughput_tok_s": 190.0
+    },
+    {
+      "provider_name": "ModelRun",
+      "provider_display_name": "ModelRun [by Modular]",
+      "tag": "modelrun/fp4",
+      "quantization": "fp4",
+      "p50_latency_ms": 504.0,
+      "p50_throughput_tok_s": 143.0
+    },
+    {
+      "provider_name": "Wafer",
+      "provider_display_name": "Wafer",
+      "tag": "wafer/us",
+      "quantization": "mxfp4",
+      "p50_latency_ms": 275.0,
+      "p50_throughput_tok_s": 187.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks Spot",
+      "tag": "fireworks/spot/flex",
+      "quantization": "unknown",
+      "p50_latency_ms": 497.0,
+      "p50_throughput_tok_s": 171.0
+    },
+    {
+      "provider_name": "Morph",
+      "provider_display_name": "Morph",
+      "tag": "morph/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 360.0,
+      "p50_throughput_tok_s": 239.0
+    },
+    {
+      "provider_name": "Doubleword",
+      "provider_display_name": "Doubleword",
+      "tag": "doubleword/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 340.0,
+      "p50_throughput_tok_s": 183.0
+    },
+    {
+      "provider_name": "Reka",
+      "provider_display_name": "Reka AI",
+      "tag": "reka",
+      "quantization": "unknown",
+      "p50_latency_ms": 619.0,
+      "p50_throughput_tok_s": 212.0
+    },
+    {
+      "provider_name": "DeepInfra",
+      "provider_display_name": "DeepInfra",
+      "tag": "deepinfra/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 464.0,
+      "p50_throughput_tok_s": 139.0
+    },
+    {
+      "provider_name": "Alibaba",
+      "provider_display_name": "Alibaba Cloud Int.",
+      "tag": "alibaba",
+      "quantization": "unknown",
+      "p50_latency_ms": 514.0,
+      "p50_throughput_tok_s": 148.0
+    },
+    {
+      "provider_name": "Pearl Research",
+      "provider_display_name": "Pearl Research",
+      "tag": "pearl-research/fp4",
+      "quantization": "fp4",
+      "p50_latency_ms": 753.0,
+      "p50_throughput_tok_s": 146.0
+    },
+    {
+      "provider_name": "Sail Research",
+      "provider_display_name": "Sail Research",
+      "tag": "sail-research/fp4/us",
+      "quantization": "fp4",
+      "p50_latency_ms": 906.0,
+      "p50_throughput_tok_s": 166.0
+    },
+    {
+      "provider_name": "Cohere",
+      "provider_display_name": "Cohere",
+      "tag": "cohere/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 404.0,
+      "p50_throughput_tok_s": 130.0
+    },
+    {
+      "provider_name": "Sail Research",
+      "provider_display_name": "Sail Research",
+      "tag": "sail-research/fp4",
+      "quantization": "fp4",
+      "p50_latency_ms": 836.5,
+      "p50_throughput_tok_s": 177.0
+    },
+    {
+      "provider_name": "Anyscale",
+      "provider_display_name": "Anyscale",
+      "tag": "anyscale",
+      "quantization": "unknown",
+      "p50_latency_ms": 586.0,
+      "p50_throughput_tok_s": 178.0
+    },
+    {
+      "provider_name": "PrimeIntellect",
+      "provider_display_name": "Prime Intellect",
+      "tag": "primeintellect",
+      "quantization": "unknown",
+      "p50_latency_ms": 323.0,
+      "p50_throughput_tok_s": 256.0
+    },
+    {
+      "provider_name": "PrimaLabs",
+      "provider_display_name": "PrimaLabs",
+      "tag": "primalabs",
+      "quantization": "unknown",
+      "p50_latency_ms": 756.0,
+      "p50_throughput_tok_s": 155.0
+    },
+    {
+      "provider_name": "Wafer",
+      "provider_display_name": "Wafer",
+      "tag": "wafer/mxfp4",
+      "quantization": "mxfp4",
+      "p50_latency_ms": 128.0,
+      "p50_throughput_tok_s": 177.0
+    },
+    {
+      "provider_name": "Particle AI",
+      "provider_display_name": "Particle AI",
+      "tag": "particle-ai/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 304.0,
+      "p50_throughput_tok_s": 254.0
+    },
+    {
+      "provider_name": "CoreWeave",
+      "provider_display_name": "CoreWeave",
+      "tag": "coreweave/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 596.0,
+      "p50_throughput_tok_s": 207.0
+    },
+    {
+      "provider_name": "InferenceNet",
+      "provider_display_name": "inference.net",
+      "tag": "inference-net/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 270.0,
+      "p50_throughput_tok_s": 147.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks Spot",
+      "tag": "fireworks/spot",
+      "quantization": "unknown",
+      "p50_latency_ms": 498.0,
+      "p50_throughput_tok_s": 171.0
+    },
+    {
+      "provider_name": "InferenceNet",
+      "provider_display_name": "inference.net",
+      "tag": "inference-net/us",
+      "quantization": "fp8",
+      "p50_latency_ms": 264.0,
+      "p50_throughput_tok_s": 146.0
+    },
+    {
+      "provider_name": "River",
+      "provider_display_name": "River",
+      "tag": "river",
+      "quantization": "unknown",
+      "p50_latency_ms": 649.0,
+      "p50_throughput_tok_s": 142.0
+    },
+    {
+      "provider_name": "Inceptron",
+      "provider_display_name": "Inceptron",
+      "tag": "inceptron/fp4",
+      "quantization": "fp4",
+      "p50_latency_ms": 319.0,
+      "p50_throughput_tok_s": 116.0
+    },
+    {
+      "provider_name": "Makora",
+      "provider_display_name": "Makora",
+      "tag": "makora/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 315.0,
+      "p50_throughput_tok_s": 142.0
+    },
+    {
+      "provider_name": "Hyperbolic",
+      "provider_display_name": "Hyperbolic",
+      "tag": "hyperbolic/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 1346.0,
+      "p50_throughput_tok_s": 120.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks",
+      "tag": "fireworks/flex",
+      "quantization": "unknown",
+      "p50_latency_ms": 430.0,
+      "p50_throughput_tok_s": 149.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks Spot",
+      "tag": "fireworks/us/spot",
+      "quantization": "unknown",
+      "p50_latency_ms": 442.0,
+      "p50_throughput_tok_s": 219.0
+    },
+    {
+      "provider_name": "Crusoe",
+      "provider_display_name": "Crusoe",
+      "tag": "crusoe/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 401.0,
+      "p50_throughput_tok_s": 182.0
+    },
+    {
+      "provider_name": "Together",
+      "provider_display_name": "Together Spot",
+      "tag": "together/spot",
+      "quantization": "unknown",
+      "p50_latency_ms": 465.0,
+      "p50_throughput_tok_s": 156.0
+    },
+    {
+      "provider_name": "Ambient",
+      "provider_display_name": "Ambient",
+      "tag": "ambient/fp4",
+      "quantization": "fp4",
+      "p50_latency_ms": 496.0,
+      "p50_throughput_tok_s": 76.0
+    },
+    {
+      "provider_name": "DigitalOcean",
+      "provider_display_name": "DigitalOcean",
+      "tag": "digitalocean",
+      "quantization": "unknown",
+      "p50_latency_ms": 423.0,
+      "p50_throughput_tok_s": 144.0
+    },
+    {
+      "provider_name": "Together",
+      "provider_display_name": "Together",
+      "tag": "together",
+      "quantization": "unknown",
+      "p50_latency_ms": 609.0,
+      "p50_throughput_tok_s": 191.0
+    },
+    {
+      "provider_name": "Together",
+      "provider_display_name": "Together",
+      "tag": "together/us",
+      "quantization": "unknown",
+      "p50_latency_ms": 523.0,
+      "p50_throughput_tok_s": 191.0
+    },
+    {
+      "provider_name": "Parasail",
+      "provider_display_name": "Parasail",
+      "tag": "parasail/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 468.0,
+      "p50_throughput_tok_s": 186.0
+    },
+    {
+      "provider_name": "Google",
+      "provider_display_name": "Google Vertex",
+      "tag": "google-vertex/global",
+      "quantization": "unknown",
+      "p50_latency_ms": 1193.0,
+      "p50_throughput_tok_s": 87.0
+    },
+    {
+      "provider_name": "Mistral",
+      "provider_display_name": "Mistral",
+      "tag": "mistral/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 968.5,
+      "p50_throughput_tok_s": 149.0
+    },
+    {
+      "provider_name": "Modal",
+      "provider_display_name": "Modal",
+      "tag": "modal",
+      "quantization": "unknown",
+      "p50_latency_ms": 1289.0,
+      "p50_throughput_tok_s": 103.0
+    },
+    {
+      "provider_name": "Modal",
+      "provider_display_name": "Modal",
+      "tag": "modal/fast",
+      "quantization": "unknown",
+      "p50_latency_ms": 301.0,
+      "p50_throughput_tok_s": 359.0
+    },
+    {
+      "provider_name": "StreamLake",
+      "provider_display_name": "StreamLake",
+      "tag": "streamlake/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 1555.0,
+      "p50_throughput_tok_s": 43.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks",
+      "tag": "fireworks",
+      "quantization": "unknown",
+      "p50_latency_ms": 353.5,
+      "p50_throughput_tok_s": 149.0
+    },
+    {
+      "provider_name": "Particle AI",
+      "provider_display_name": "Particle AI",
+      "tag": "particle-ai/fp8/fast",
+      "quantization": "fp8",
+      "p50_latency_ms": 259.5,
+      "p50_throughput_tok_s": 472.0
+    },
+    {
+      "provider_name": "BaseTen",
+      "provider_display_name": "Baseten",
+      "tag": "baseten/fast",
+      "quantization": "unknown",
+      "p50_latency_ms": 375.0,
+      "p50_throughput_tok_s": 699.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks",
+      "tag": "fireworks/us",
+      "quantization": "unknown",
+      "p50_latency_ms": 316.0,
+      "p50_throughput_tok_s": 132.0
+    },
+    {
+      "provider_name": "Baidu",
+      "provider_display_name": "Baidu Qianfan",
+      "tag": "baidu/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 1059.0,
+      "p50_throughput_tok_s": 127.0
+    },
+    {
+      "provider_name": "Mistral",
+      "provider_display_name": "Mistral Contributor",
+      "tag": "mistral/contributor",
+      "quantization": "fp8",
+      "p50_latency_ms": 372.5,
+      "p50_throughput_tok_s": 117.0
+    },
+    {
+      "provider_name": "Together",
+      "provider_display_name": "Together",
+      "tag": "together/fast",
+      "quantization": "unknown",
+      "p50_latency_ms": 248.0,
+      "p50_throughput_tok_s": 269.0
+    },
+    {
+      "provider_name": "Near AI",
+      "provider_display_name": "NEAR AI",
+      "tag": "near-ai",
+      "quantization": "unknown",
+      "p50_latency_ms": 1416.5,
+      "p50_throughput_tok_s": 47.0
+    },
+    {
+      "provider_name": "BaseTen",
+      "provider_display_name": "Baseten",
+      "tag": "baseten",
+      "quantization": "unknown",
+      "p50_latency_ms": 508.0,
+      "p50_throughput_tok_s": 268.0
+    },
+    {
+      "provider_name": "BaseTen",
+      "provider_display_name": "Baseten",
+      "tag": "baseten/us",
+      "quantization": "unknown",
+      "p50_latency_ms": 619.0,
+      "p50_throughput_tok_s": 259.0
+    },
+    {
+      "provider_name": "Crusoe",
+      "provider_display_name": "Crusoe",
+      "tag": "crusoe/fp8/fast",
+      "quantization": "fp8",
+      "p50_latency_ms": 237.0,
+      "p50_throughput_tok_s": 335.0
+    },
+    {
+      "provider_name": "Nebius",
+      "provider_display_name": "Nebius Token Factory",
+      "tag": "nebius/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 690.0,
+      "p50_throughput_tok_s": 71.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks",
+      "tag": "fireworks/ultrafast",
+      "quantization": "unknown",
+      "p50_latency_ms": 554.0,
+      "p50_throughput_tok_s": 471.0
+    },
+    {
+      "provider_name": "DeepInfra",
+      "provider_display_name": "DeepInfra",
+      "tag": "deepinfra/fp8/flex",
+      "quantization": "fp8",
+      "p50_latency_ms": 22366.0,
+      "p50_throughput_tok_s": 24.0
+    }
+  ],
+  "deepseek/deepseek-v4.1-flash": [
+    {
+      "provider_name": "CoreWeave",
+      "provider_display_name": "CoreWeave",
+      "tag": "coreweave/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 473.0,
+      "p50_throughput_tok_s": 234.0
+    },
+    {
+      "provider_name": "Relace",
+      "provider_display_name": "Relace",
+      "tag": "relace/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 362.0,
+      "p50_throughput_tok_s": 159.0
+    },
+    {
+      "provider_name": "Wafer",
+      "provider_display_name": "Wafer",
+      "tag": "wafer/us",
+      "quantization": "mxfp4",
+      "p50_latency_ms": 202.0,
+      "p50_throughput_tok_s": 128.0
+    },
+    {
+      "provider_name": "Alibaba",
+      "provider_display_name": "Alibaba Cloud Int.",
+      "tag": "alibaba",
+      "quantization": "unknown",
+      "p50_latency_ms": 547.0,
+      "p50_throughput_tok_s": 122.0
+    },
+    {
+      "provider_name": "River",
+      "provider_display_name": "River",
+      "tag": "river",
+      "quantization": "unknown",
+      "p50_latency_ms": 650.0,
+      "p50_throughput_tok_s": 154.0
+    },
+    {
+      "provider_name": "Cohere",
+      "provider_display_name": "Cohere",
+      "tag": "cohere/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 569.5,
+      "p50_throughput_tok_s": 174.0
+    },
+    {
+      "provider_name": "DeepInfra",
+      "provider_display_name": "DeepInfra",
+      "tag": "deepinfra/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 411.0,
+      "p50_throughput_tok_s": 140.0
+    },
+    {
+      "provider_name": "Reka",
+      "provider_display_name": "Reka AI",
+      "tag": "reka",
+      "quantization": "unknown",
+      "p50_latency_ms": 449.0,
+      "p50_throughput_tok_s": 156.0
+    },
+    {
+      "provider_name": "Crusoe",
+      "provider_display_name": "Crusoe",
+      "tag": "crusoe/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 495.0,
+      "p50_throughput_tok_s": 199.0
+    },
+    {
+      "provider_name": "DigitalOcean",
+      "provider_display_name": "DigitalOcean",
+      "tag": "digitalocean",
+      "quantization": "unknown",
+      "p50_latency_ms": 636.0,
+      "p50_throughput_tok_s": 190.0
+    },
+    {
+      "provider_name": "Together",
+      "provider_display_name": "Together",
+      "tag": "together",
+      "quantization": "unknown",
+      "p50_latency_ms": 221.0,
+      "p50_throughput_tok_s": 357.0
+    },
+    {
+      "provider_name": "InferenceNet",
+      "provider_display_name": "inference.net",
+      "tag": "inference-net/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 256.0,
+      "p50_throughput_tok_s": 144.0
+    },
+    {
+      "provider_name": "InferenceNet",
+      "provider_display_name": "inference.net",
+      "tag": "inference-net/us",
+      "quantization": "fp8",
+      "p50_latency_ms": 374.0,
+      "p50_throughput_tok_s": 138.0
+    },
+    {
+      "provider_name": "Wafer",
+      "provider_display_name": "Wafer",
+      "tag": "wafer/mxfp4",
+      "quantization": "mxfp4",
+      "p50_latency_ms": 184.0,
+      "p50_throughput_tok_s": 132.0
+    },
+    {
+      "provider_name": "BaseTen",
+      "provider_display_name": "Baseten",
+      "tag": "baseten",
+      "quantization": "unknown",
+      "p50_latency_ms": 328.0,
+      "p50_throughput_tok_s": 226.0
+    },
+    {
+      "provider_name": "Parasail",
+      "provider_display_name": "Parasail",
+      "tag": "parasail/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 477.0,
+      "p50_throughput_tok_s": 198.0
+    },
+    {
+      "provider_name": "DeepInfra",
+      "provider_display_name": "DeepInfra",
+      "tag": "deepinfra/fp8/priority",
+      "quantization": "fp8",
+      "p50_latency_ms": 402.0,
+      "p50_throughput_tok_s": 134.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks Spot",
+      "tag": "fireworks/us/spot",
+      "quantization": "unknown",
+      "p50_latency_ms": 646.0,
+      "p50_throughput_tok_s": 178.0
+    },
+    {
+      "provider_name": "PrimeIntellect",
+      "provider_display_name": "Prime Intellect",
+      "tag": "primeintellect/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 442.0,
+      "p50_throughput_tok_s": 103.0
+    },
+    {
+      "provider_name": "Together",
+      "provider_display_name": "Together",
+      "tag": "together/us",
+      "quantization": "unknown",
+      "p50_latency_ms": 241.0,
+      "p50_throughput_tok_s": 349.0
+    },
+    {
+      "provider_name": "DeepInfra",
+      "provider_display_name": "DeepInfra",
+      "tag": "deepinfra/fp8/flex",
+      "quantization": "fp8",
+      "p50_latency_ms": 1122.0,
+      "p50_throughput_tok_s": 102.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks Spot",
+      "tag": "fireworks/spot",
+      "quantization": "unknown",
+      "p50_latency_ms": 510.0,
+      "p50_throughput_tok_s": 95.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks",
+      "tag": "fireworks/us",
+      "quantization": "unknown",
+      "p50_latency_ms": 735.0,
+      "p50_throughput_tok_s": 187.0
+    },
+    {
+      "provider_name": "Google",
+      "provider_display_name": "Google Vertex",
+      "tag": "google-vertex/global",
+      "quantization": "unknown",
+      "p50_latency_ms": 622.0,
+      "p50_throughput_tok_s": 102.5
+    },
+    {
+      "provider_name": "Parasail",
+      "provider_display_name": "Parasail",
+      "tag": "parasail/fast",
+      "quantization": "fp8",
+      "p50_latency_ms": 374.0,
+      "p50_throughput_tok_s": 172.0
+    },
+    {
+      "provider_name": "Fireworks",
+      "provider_display_name": "Fireworks",
+      "tag": "fireworks",
+      "quantization": "unknown",
+      "p50_latency_ms": 444.5,
+      "p50_throughput_tok_s": 81.0
+    },
+    {
+      "provider_name": "Crusoe",
+      "provider_display_name": "Crusoe",
+      "tag": "crusoe/fp8/fast",
+      "quantization": "fp8",
+      "p50_latency_ms": 521.0,
+      "p50_throughput_tok_s": 143.0
+    },
+    {
+      "provider_name": "SiliconFlow",
+      "provider_display_name": "SiliconFlow",
+      "tag": "siliconflow/fp8",
+      "quantization": "fp8",
+      "p50_latency_ms": 1890.0,
+      "p50_throughput_tok_s": 38.0
+    },
+    {
+      "provider_name": "Modal",
+      "provider_display_name": "Modal",
+      "tag": "modal",
+      "quantization": "unknown",
+      "p50_latency_ms": 370.0,
+      "p50_throughput_tok_s": 226.0
+    },
+    {
+      "provider_name": "BaseTen",
+      "provider_display_name": "Baseten",
+      "tag": "baseten/us",
+      "quantization": "unknown",
+      "p50_latency_ms": 327.0,
+      "p50_throughput_tok_s": 262.0
+    }
+  ]
+}

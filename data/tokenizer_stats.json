@@ -1,0 +1,167 @@
+{
+  "tokenizer_class": "PreTrainedTokenizerFast",
+  "model_type": "BPE",
+  "bpe_vocab_size": 128000,
+  "added_tokens": 1283,
+  "union_ids": 129280,
+  "max_id": 129279,
+  "missing_ids": [],
+  "config_vocab_size": 129280,
+  "bos_token_id": 0,
+  "eos_token_id": 1,
+  "pad_token_id": 2,
+  "image_token_id": 129264,
+  "dspark_noise_token_id": 128799,
+  "dspark_noise_token": "<\uff5cSystem\uff5c>",
+  "image_token": "<\uff5cdeepseek_image\uff5c>",
+  "pad_token_config": {
+    "__type": "AddedToken",
+    "content": "<\uff5cend\u2581of\u2581sentence\uff5c>",
+    "lstrip": false,
+    "normalized": true,
+    "rstrip": false,
+    "single_word": false
+  },
+  "model_max_length": 1048576,
+  "n_special_added": 1229,
+  "n_nonspecial_added": 54,
+  "interesting": [
+    {
+      "content": "<\uff5cbegin\u2581of\u2581sentence\uff5c>",
+      "in_bpe_vocab": true,
+      "bpe_id": 0,
+      "added": true,
+      "added_id": 0,
+      "special": true
+    },
+    {
+      "content": "<\uff5cend\u2581of\u2581sentence\uff5c>",
+      "in_bpe_vocab": true,
+      "bpe_id": 1,
+      "added": true,
+      "added_id": 1,
+      "special": true
+    },
+    {
+      "content": "<\uff5c\u2581pad\u2581\uff5c>",
+      "in_bpe_vocab": true,
+      "bpe_id": 2,
+      "added": true,
+      "added_id": 2,
+      "special": true
+    },
+    {
+      "content": "<\uff5cUser\uff5c>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128803,
+      "special": false
+    },
+    {
+      "content": "<\uff5cAssistant\uff5c>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128804,
+      "special": false
+    },
+    {
+      "content": "<\uff5cSystem\uff5c>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128799,
+      "special": false
+    },
+    {
+      "content": "<think>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128821,
+      "special": false
+    },
+    {
+      "content": "</think>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128822,
+      "special": false
+    },
+    {
+      "content": "<\uff5cdeepseek_image\uff5c>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 129264,
+      "special": false
+    },
+    {
+      "content": "\uff5cDSML\uff5c",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128825,
+      "special": false
+    },
+    {
+      "content": "<\uff5clatest_reminder\uff5c>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128828,
+      "special": false
+    },
+    {
+      "content": "<\uff5caction\uff5c>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128829,
+      "special": false
+    },
+    {
+      "content": "<\uff5cquery\uff5c>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128830,
+      "special": false
+    },
+    {
+      "content": "<\uff5cauthority\uff5c>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128831,
+      "special": false
+    },
+    {
+      "content": "<\uff5cdomain\uff5c>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128832,
+      "special": false
+    },
+    {
+      "content": "<\uff5ctitle\uff5c>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128836,
+      "special": false
+    },
+    {
+      "content": "<\uff5cread_url\uff5c>",
+      "in_bpe_vocab": false,
+      "bpe_id": null,
+      "added": true,
+      "added_id": 128845,
+      "special": false
+    }
+  ],
+  "generation_config_json": "absent from the Hugging Face repo (HTTP 404 at fetch)"
+}

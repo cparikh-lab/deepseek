@@ -1,0 +1,303 @@
+{
+  "fetched_at_utc": "2026-12-30T12:27:00Z",
+  "n_shards": 48,
+  "n_tensors_headers": 96085,
+  "n_tensors_index": 96085,
+  "index_minus_headers": [],
+  "headers_minus_index": [],
+  "index_metadata": {
+    "total_size": 510286023000
+  },
+  "shards": [
+    {
+      "shard": "model-00001-of-00048.safetensors",
+      "header_len": 640,
+      "n_tensors": 7,
+      "payload_bytes": 148029440
+    },
+    {
+      "shard": "model-00002-of-00048.safetensors",
+      "header_len": 344,
+      "n_tensors": 4,
+      "payload_bytes": 1323857920
+    },
+    {
+      "shard": "model-00003-of-00048.safetensors",
+      "header_len": 259112,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00004-of-00048.safetensors",
+      "header_len": 259112,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00005-of-00048.safetensors",
+      "header_len": 260056,
+      "n_tensors": 2350,
+      "payload_bytes": 7431397080
+    },
+    {
+      "shard": "model-00006-of-00048.safetensors",
+      "header_len": 259112,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00007-of-00048.safetensors",
+      "header_len": 259112,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00008-of-00048.safetensors",
+      "header_len": 259112,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00009-of-00048.safetensors",
+      "header_len": 259112,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00010-of-00048.safetensors",
+      "header_len": 259112,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00011-of-00048.safetensors",
+      "header_len": 260056,
+      "n_tensors": 2350,
+      "payload_bytes": 7431397080
+    },
+    {
+      "shard": "model-00012-of-00048.safetensors",
+      "header_len": 259112,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00013-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00014-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00015-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00016-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00017-of-00048.safetensors",
+      "header_len": 262408,
+      "n_tensors": 2350,
+      "payload_bytes": 7431397080
+    },
+    {
+      "shard": "model-00018-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00019-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00020-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00021-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00022-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00023-of-00048.safetensors",
+      "header_len": 262256,
+      "n_tensors": 2349,
+      "payload_bytes": 7426154200
+    },
+    {
+      "shard": "model-00024-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00025-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00026-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00027-of-00048.safetensors",
+      "header_len": 261800,
+      "n_tensors": 2345,
+      "payload_bytes": 7420778968
+    },
+    {
+      "shard": "model-00028-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00029-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00030-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00031-of-00048.safetensors",
+      "header_len": 261800,
+      "n_tensors": 2345,
+      "payload_bytes": 7420778968
+    },
+    {
+      "shard": "model-00032-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00033-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00034-of-00048.safetensors",
+      "header_len": 261456,
+      "n_tensors": 2342,
+      "payload_bytes": 7415203288
+    },
+    {
+      "shard": "model-00035-of-00048.safetensors",
+      "header_len": 260808,
+      "n_tensors": 2337,
+      "payload_bytes": 7395076568
+    },
+    {
+      "shard": "model-00036-of-00048.safetensors",
+      "header_len": 260472,
+      "n_tensors": 2334,
+      "payload_bytes": 7389500888
+    },
+    {
+      "shard": "model-00037-of-00048.safetensors",
+      "header_len": 260472,
+      "n_tensors": 2334,
+      "payload_bytes": 7389500888
+    },
+    {
+      "shard": "model-00038-of-00048.safetensors",
+      "header_len": 260472,
+      "n_tensors": 2334,
+      "payload_bytes": 7389500888
+    },
+    {
+      "shard": "model-00039-of-00048.safetensors",
+      "header_len": 260808,
+      "n_tensors": 2337,
+      "payload_bytes": 7395076568
+    },
+    {
+      "shard": "model-00040-of-00048.safetensors",
+      "header_len": 260472,
+      "n_tensors": 2334,
+      "payload_bytes": 7389500888
+    },
+    {
+      "shard": "model-00041-of-00048.safetensors",
+      "header_len": 260472,
+      "n_tensors": 2334,
+      "payload_bytes": 7389500888
+    },
+    {
+      "shard": "model-00042-of-00048.safetensors",
+      "header_len": 260472,
+      "n_tensors": 2334,
+      "payload_bytes": 7389500888
+    },
+    {
+      "shard": "model-00043-of-00048.safetensors",
+      "header_len": 176,
+      "n_tensors": 2,
+      "payload_bytes": 1323837440
+    },
+    {
+      "shard": "model-00044-of-00048.safetensors",
+      "header_len": 84928,
+      "n_tensors": 801,
+      "payload_bytes": 2652643800
+    },
+    {
+      "shard": "model-00045-of-00048.safetensors",
+      "header_len": 84608,
+      "n_tensors": 798,
+      "payload_bytes": 2573913560
+    },
+    {
+      "shard": "model-00046-of-00048.safetensors",
+      "header_len": 85616,
+      "n_tensors": 802,
+      "payload_bytes": 2706317272
+    },
+    {
+      "shard": "model-00047-of-00048.safetensors",
+      "header_len": 656,
+      "n_tensors": 6,
+      "payload_bytes": 101535150272
+    },
+    {
+      "shard": "model-00048-of-00048.safetensors",
+      "header_len": 664,
+      "n_tensors": 6,
+      "payload_bytes": 101537925968
+    }
+  ],
+  "total_payload_bytes": 510286023000,
+  "total_header_bytes": 10689944
+}

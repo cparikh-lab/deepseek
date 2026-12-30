@@ -1,0 +1,18 @@
+{
+  "note": "Headline figures copied from the measurement outputs. Recompute with lab/teardown/run_all.py.",
+  "hf_repo": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "hf_sha": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+  "logical_params": 763205315794,
+  "stored_numel": 508182659298,
+  "checkpoint_payload_bytes": 510286023000,
+  "checkpoint_payload_gb": 510.286023,
+  "global_kv_bytes_per_token": 890.0,
+  "decode_active_params_derived": 16792502384,
+  "prefill_encoder_only_excl_embed_lm_derived": 8600664248,
+  "sources": {
+    "logical_params": "data/param_summary.json",
+    "components": "data/component_breakdown.csv",
+    "kv": "data/kv_cache.json",
+    "providers": "data/providers.csv"
+  }
+}

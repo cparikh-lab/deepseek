@@ -1,0 +1,445 @@
+{
+  "source": {
+    "config": "data/sources/config.json",
+    "kernels": "inference/model.py Attention._compress_kv, Attention._window_kv, Indexer.forward"
+  },
+  "constants": {
+    "head_dim": 512,
+    "window_size": 128,
+    "index_head_dim": 128,
+    "index_n_heads": 32,
+    "index_topk": 512,
+    "main_kv_format": "MXFP4 E2M1 payload + E4M3 scale per 16 channels",
+    "indexer_k_format": "MXFP4 E2M1 payload + E8M0 scale per 32 channels",
+    "window_kv_format": "FP8 E4M3 payload + E8M0 scale per 32 channels",
+    "main_bytes_per_compressed_entry": 288,
+    "indexer_bytes_per_compressed_entry": 68,
+    "window_bytes_per_slot": 528
+  },
+  "kv_sources": [
+    {
+      "layer_id": 2,
+      "compress_ratio": 2,
+      "main_kv_bytes_per_entry": 288,
+      "indexer_k_bytes_per_entry": 68,
+      "main_kv_bytes_per_token": 144.0,
+      "indexer_k_bytes_per_token": 34.0,
+      "global_bytes_per_token": 178.0
+    },
+    {
+      "layer_id": 8,
+      "compress_ratio": 2,
+      "main_kv_bytes_per_entry": 288,
+      "indexer_k_bytes_per_entry": 68,
+      "main_kv_bytes_per_token": 144.0,
+      "indexer_k_bytes_per_token": 34.0,
+      "global_bytes_per_token": 178.0
+    },
+    {
+      "layer_id": 14,
+      "compress_ratio": 2,
+      "main_kv_bytes_per_entry": 288,
+      "indexer_k_bytes_per_entry": 68,
+      "main_kv_bytes_per_token": 144.0,
+      "indexer_k_bytes_per_token": 34.0,
+      "global_bytes_per_token": 178.0
+    },
+    {
+      "layer_id": 20,
+      "compress_ratio": 1,
+      "main_kv_bytes_per_entry": 288,
+      "indexer_k_bytes_per_entry": 68,
+      "main_kv_bytes_per_token": 288.0,
+      "indexer_k_bytes_per_token": 68.0,
+      "global_bytes_per_token": 356.0
+    }
+  ],
+  "global_kv_bytes_per_token": 890.0,
+  "paper_claimed_global_kv_bytes_per_token": 890,
+  "matches_paper_890": true,
+  "naive_unshared_global_bytes_per_token": 10324.0,
+  "sharing_reduction_factor": 11.6,
+  "window_runtime_bytes_all_layers": 2906112,
+  "layer_roles": [
+    {
+      "layer_id": 0,
+      "compress_ratio": 0,
+      "role": "swa_only",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 1,
+      "compress_ratio": 0,
+      "role": "swa_only",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 2,
+      "compress_ratio": 2,
+      "role": "csa2_full",
+      "owns_compressed_kv": true,
+      "owns_indexer": true,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 3,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 4,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 5,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 6,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 7,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 8,
+      "compress_ratio": 2,
+      "role": "csa2_full",
+      "owns_compressed_kv": true,
+      "owns_indexer": true,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 9,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 10,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 11,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 12,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 13,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 14,
+      "compress_ratio": 2,
+      "role": "csa2_full",
+      "owns_compressed_kv": true,
+      "owns_indexer": true,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 15,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 16,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 17,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 18,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 19,
+      "compress_ratio": 2,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "encoder"
+    },
+    {
+      "layer_id": 20,
+      "compress_ratio": 1,
+      "role": "csa2_full",
+      "owns_compressed_kv": true,
+      "owns_indexer": true,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 21,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 22,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 23,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 24,
+      "compress_ratio": 1,
+      "role": "csa2_reindex",
+      "owns_compressed_kv": false,
+      "owns_indexer": true,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 25,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 26,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 27,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 28,
+      "compress_ratio": 1,
+      "role": "csa2_reindex",
+      "owns_compressed_kv": false,
+      "owns_indexer": true,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 29,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 30,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 31,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 32,
+      "compress_ratio": 1,
+      "role": "csa2_reindex",
+      "owns_compressed_kv": false,
+      "owns_indexer": true,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 33,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 34,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 35,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 36,
+      "compress_ratio": 1,
+      "role": "csa2_reindex",
+      "owns_compressed_kv": false,
+      "owns_indexer": true,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 37,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 38,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 39,
+      "compress_ratio": 1,
+      "role": "csa2_reuse",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "decoder"
+    },
+    {
+      "layer_id": 40,
+      "compress_ratio": 0,
+      "role": "dspark_swa",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "dspark"
+    },
+    {
+      "layer_id": 41,
+      "compress_ratio": 0,
+      "role": "dspark_swa",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "dspark"
+    },
+    {
+      "layer_id": 42,
+      "compress_ratio": 0,
+      "role": "dspark_swa",
+      "owns_compressed_kv": false,
+      "owns_indexer": false,
+      "stack": "dspark"
+    }
+  ],
+  "footprints": [
+    {
+      "seq_len": 128,
+      "global_kv_bytes": 113920.0,
+      "global_kv_gb": 0.00011392,
+      "window_kv_bytes_all_layers": 2906112,
+      "window_kv_mb": 2.906112
+    },
+    {
+      "seq_len": 4096,
+      "global_kv_bytes": 3645440.0,
+      "global_kv_gb": 0.00364544,
+      "window_kv_bytes_all_layers": 2906112,
+      "window_kv_mb": 2.906112
+    },
+    {
+      "seq_len": 65536,
+      "global_kv_bytes": 58327040.0,
+      "global_kv_gb": 0.05832704,
+      "window_kv_bytes_all_layers": 2906112,
+      "window_kv_mb": 2.906112
+    },
+    {
+      "seq_len": 1048576,
+      "global_kv_bytes": 933232640.0,
+      "global_kv_gb": 0.93323264,
+      "window_kv_bytes_all_layers": 2906112,
+      "window_kv_mb": 2.906112
+    }
+  ],
+  "math": {
+    "main_entry": "512/2 + 512/16 = 256 + 32 = 288",
+    "index_entry": "128/2 + 128/32 = 64 + 4 = 68",
+    "window_slot": "512 + 512/32 = 512 + 16 = 528",
+    "per_token": "(288+68)/2 + (288+68)/2 + (288+68)/2 + (288+68)/1 = 890.0"
+  }
+}

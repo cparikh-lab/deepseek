@@ -1,0 +1,102 @@
+{
+  "shard": "model-00001-of-00048.safetensors",
+  "header_len": 640,
+  "n_tensors": 7,
+  "metadata": null,
+  "tensors": [
+    {
+      "name": "aligner.w1.bias",
+      "dtype": "BF16",
+      "shape": [
+        5120
+      ],
+      "data_offsets": [
+        0,
+        10240
+      ],
+      "stored_numel": 5120,
+      "nbytes": 10240
+    },
+    {
+      "name": "aligner.w1.weight",
+      "dtype": "BF16",
+      "shape": [
+        5120,
+        9216
+      ],
+      "data_offsets": [
+        10240,
+        94382080
+      ],
+      "stored_numel": 47185920,
+      "nbytes": 94371840
+    },
+    {
+      "name": "aligner.w2.bias",
+      "dtype": "BF16",
+      "shape": [
+        5120
+      ],
+      "data_offsets": [
+        94382080,
+        94392320
+      ],
+      "stored_numel": 5120,
+      "nbytes": 10240
+    },
+    {
+      "name": "aligner.w2.weight",
+      "dtype": "BF16",
+      "shape": [
+        5120,
+        5120
+      ],
+      "data_offsets": [
+        94392320,
+        146821120
+      ],
+      "stored_numel": 26214400,
+      "nbytes": 52428800
+    },
+    {
+      "name": "vision.norm.weight",
+      "dtype": "BF16",
+      "shape": [
+        1024
+      ],
+      "data_offsets": [
+        146821120,
+        146823168
+      ],
+      "stored_numel": 1024,
+      "nbytes": 2048
+    },
+    {
+      "name": "vision.patch_embed.proj.bias",
+      "dtype": "BF16",
+      "shape": [
+        1024
+      ],
+      "data_offsets": [
+        146823168,
+        146825216
+      ],
+      "stored_numel": 1024,
+      "nbytes": 2048
+    },
+    {
+      "name": "vision.patch_embed.proj.weight",
+      "dtype": "BF16",
+      "shape": [
+        1024,
+        588
+      ],
+      "data_offsets": [
+        146825216,
+        148029440
+      ],
+      "stored_numel": 602112,
+      "nbytes": 1204224
+    }
+  ]
+}

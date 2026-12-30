@@ -1,0 +1,61 @@
+{
+  "shard": "model-00002-of-00048.safetensors",
+  "header_len": 344,
+  "n_tensors": 4,
+  "metadata": null,
+  "tensors": [
+    {
+      "name": "embed.weight",
+      "dtype": "BF16",
+      "shape": [
+        129280,
+        5120
+      ],
+      "data_offsets": [
+        0,
+        1323827200
+      ],
+      "stored_numel": 661913600,
+      "nbytes": 1323827200
+    },
+    {
+      "name": "image_end",
+      "dtype": "BF16",
+      "shape": [
+        5120
+      ],
+      "data_offsets": [
+        1323827200,
+        1323837440
+      ],
+      "stored_numel": 5120,
+      "nbytes": 10240
+    },
+    {
+      "name": "image_newline",
+      "dtype": "BF16",
+      "shape": [
+        5120
+      ],
+      "data_offsets": [
+        1323837440,
+        1323847680
+      ],
+      "stored_numel": 5120,
+      "nbytes": 10240
+    },
+    {
+      "name": "image_start",
+      "dtype": "BF16",
+      "shape": [
+        5120
+      ],
+      "data_offsets": [
+        1323847680,
+        1323857920
+      ],
+      "stored_numel": 5120,
+      "nbytes": 10240
+    }
+  ]
+}

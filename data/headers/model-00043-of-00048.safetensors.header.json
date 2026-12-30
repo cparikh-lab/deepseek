@@ -1,0 +1,35 @@
+{
+  "shard": "model-00043-of-00048.safetensors",
+  "header_len": 176,
+  "n_tensors": 2,
+  "metadata": null,
+  "tensors": [
+    {
+      "name": "head.weight",
+      "dtype": "BF16",
+      "shape": [
+        129280,
+        5120
+      ],
+      "data_offsets": [
+        0,
+        1323827200
+      ],
+      "stored_numel": 661913600,
+      "nbytes": 1323827200
+    },
+    {
+      "name": "norm.weight",
+      "dtype": "BF16",
+      "shape": [
+        5120
+      ],
+      "data_offsets": [
+        1323827200,
+        1323837440
+      ],
+      "stored_numel": 5120,
+      "nbytes": 10240
+    }
+  ]
+}
